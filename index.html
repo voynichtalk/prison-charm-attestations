@@ -137,7 +137,7 @@ function score(r){
  return (f.includes('couplet line 1')?8:0)+(/\bmultos\b/.test(p?norm(words(p,'multos')):norm(r.reading))?4:0)+(/[ +]/.test(n)?2:0)+(/dabas$/.test(n)?1:0)+(p&&words(p,'carcere')?.5:0)}
 function anchor(){
  const src=esc((window.CLIPS||{})[A.clip]||A.clip);
- $('anchor').innerHTML=`<h2>Voynich manuscript, f. 116v</h2>${cuts(A,src)}<details><summary>Whole line</summary><div class="full"><figure><div class="pan"><a href="${esc(A.url)}"><img class="clip" src="${src}" alt="The first full line of f. 116v"></a></div><figcaption>${esc(A.clip_rights)}</figcaption></figure><div class="read">${A.parts[0].lines.map(line).join('')}</div></div></details><p>This is a proposed reading, not a settled one. The line is damaged and partly written over. The entries below are compared with it.</p>`}
+ $('anchor').innerHTML=`<h2>Voynich manuscript, f. 116v</h2>${cuts(A,src)}<details><summary>Whole line</summary><div class="full"><figure><div class="pan"><a href="${esc(A.url)}"><img class="clip" src="${src}" alt="The first full line of f. 116v"></a></div><figcaption>${esc(A.clip_rights)}</figcaption></figure><div class="read">${A.parts[0].lines.map(line).join('')}</div></div></details><p>This is a proposed reading, not a settled one. Parts of the line are faded. The dark letter in <i>car</i> can be read as an <i>a</i> with two storeys. The entries below are compared with it.</p>`}
 function draw(){
  const q=norm($('q').value.trim()).split(/\s+/).filter(Boolean),f=$('fam').value,v=$('feat').value,u=$('use').value,c=$('clip').checked;
  const L=D.filter(r=>(!f||r.group==f)&&(!v||r.features.split('; ').includes(v))&&(!u||r.use.split('; ').includes(u))&&(!c||r.clip)&&q.every(w=>r._s.includes(w)));
