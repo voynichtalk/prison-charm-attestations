@@ -15,13 +15,15 @@
     114
    ]
   ],
-  "gates": [
+  "multos": [
    [
     566,
     4,
     196,
     72
-   ],
+   ]
+  ],
+  "portas": [
    [
     1270,
     16,
@@ -29,7 +31,13 @@
     86
    ]
   ],
-  "prison": [
+  "carcere": [
+   [
+    856,
+    24,
+    48,
+    50
+   ],
    [
     966,
     24,
@@ -42,7 +50,7 @@
   {
    "label": "",
    "lines": [
-    "+ {name:anchiton oladabas} + {gates:multos} + te + {prison:car[?] cere} + {gates:portas} + n[?] +"
+    "+ {name:anchiton oladabas} + {multos:multos} + {carcere:te} + {carcere:car[?] cere} + {portas:portas} + n[?] +"
    ],
    "translation": "Not translatable as it stands. Compared with the couplet: Anthionadabas, many gates from prison."
   }

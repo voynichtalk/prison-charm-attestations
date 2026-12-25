@@ -1,0 +1,26 @@
+name: Suggest a correction
+description: A wrong reading, folio, date, dialect or link in an existing entry
+title: "Correction: "
+labels: ["correction"]
+body:
+  - type: input
+    id: entry
+    attributes: {label: Entry, description: "The id of the entry. Filled in for you when you come from the page."}
+    validations: {required: true}
+  - type: textarea
+    id: change
+    attributes: {label: What should change, description: "Give the old and the new text."}
+    validations: {required: true}
+  - type: input
+    id: evidence
+    attributes: {label: Link to the exact page or source, placeholder: "https://"}
+    validations: {required: true}
+  - type: dropdown
+    id: checked
+    attributes:
+      label: Has a person compared this with the page image?
+      options: ["Yes, I looked at the page myself", "No, not checked by a person"]
+    validations: {required: true}
+  - type: input
+    id: ai
+    attributes: {label: Which AI was used, if any}

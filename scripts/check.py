@@ -10,7 +10,7 @@ ALLOWED = {
     "status": {"page", "text", "forum"},
 }
 LISTS = {
-    "features": {"couplet line 1", "couplet line 2", "prison", "unbeaten", "Joshua"},
+    "features": {"couplet line 1", "couplet line 2", "prison", "unbeaten", "Joshua", "court"},
     "use": {"carried", "ring", "swallowed", "not stated"},
 }
 def check(path=ROOT / "data/attestations.csv"):
@@ -47,7 +47,7 @@ def check(path=ROOT / "data/attestations.csv"):
                 if not re.fullmatch(r"clips/[a-z0-9-]+\.jpg", r["clip"]) or not (ROOT / r["clip"]).is_file(): bad("clip file not found")
                 if not r["clip_rights"]: bad("a clip needs clip_rights")
     return errors
-CATS = ("name", "gates", "prison", "unbeaten")
+CATS = ("name", "multos", "carcere", "portas")
 def jpeg_size(path):
     b, i = path.read_bytes(), 2
     while i < len(b) - 9:

@@ -39,7 +39,7 @@ mark{background:none;color:var(--rub);font-weight:600}
 .act a{padding:4px 0}
 .clip{width:100%;height:auto;display:block;border-radius:4px;max-height:430px;object-fit:contain;object-position:left top}
 figure{margin:0;min-width:0}figcaption{font-size:12.5px;color:var(--mut);margin-top:4px}
-.name{--c:var(--cb)}.gates{--c:var(--ct)}.prison{--c:var(--ck)}.unbeaten{--c:var(--cm)}
+.name{--c:var(--cb)}.multos{--c:var(--ct)}.carcere{--c:var(--ck)}.portas{--c:var(--cm)}
 #anchor{border:1px solid var(--line);background:var(--card);border-radius:6px;padding:18px 20px;margin-top:26px}#anchor h2{font-size:22px;margin-bottom:12px}#anchor>p{margin:12px 0 0;max-width:68ch}#anchor .full{grid-template-columns:minmax(0,1fr)}.pan{overflow-x:auto}.pan .clip{min-width:900px}
 .cuts{--z:1;display:flex;flex-wrap:wrap;gap:16px 26px;align-items:flex-start}.cuts figure{max-width:100%}
 .lab{font-size:13px;font-weight:600;color:var(--c);margin-bottom:5px}.kw{font:23px/1.35 "Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;border-bottom:4px solid var(--c);padding-bottom:3px}.im{display:flex;flex-wrap:wrap;gap:6px;align-items:flex-end;min-height:calc(66px*var(--z))}
@@ -50,7 +50,7 @@ summary{cursor:pointer;padding:10px 0;width:fit-content;font-size:15px;text-deco
 @media(min-width:820px){.full{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
 h4{font-size:15px;margin:0 0 4px}.full .read{margin:0 0 12px;max-width:68ch}.ln{padding-left:1.2em;text-indent:-1.2em}
 .w{color:var(--c)}
-footer{margin-top:60px;padding-bottom:50px;border-top:1px solid var(--line);padding-top:22px;font-size:15px}footer p{max-width:68ch}
+.flow{display:grid;justify-items:center;max-width:760px;margin:16px 0 0}.flow div{border:1px solid var(--line);background:var(--card);border-radius:6px;padding:12px 16px;width:100%;max-width:520px}.flow b{display:block;font-size:17px}.flow span{display:block;font-size:14px;color:var(--mut)}.flow i{font-style:normal;font-size:14px;color:var(--mut);border-left:2px dashed var(--mut);padding:13px 0;margin:4px 0;width:0;white-space:nowrap}.cp{margin:26px 0 10px;color:var(--mut)}.flow i.s{border-left-style:solid}.flow i em{display:inline-block;transform:translateY(0);font-style:normal}.rel{list-style:none;margin:10px 0 0;padding:0}.rel li{border-top:1px solid var(--line);padding:10px 0;max-width:80ch}.rel b{font-weight:600}.rel span{display:block;color:var(--mut);font-size:15px}footer{margin-top:60px;padding-bottom:50px;border-top:1px solid var(--line);padding-top:22px;font-size:15px}footer p{max-width:68ch}
 .none{padding:40px 0}
 @media(max-width:640px){.bar{position:static;display:grid;grid-template-columns:1fr 1fr}.bar label{min-width:0}#q,#fam,#feat,#use,#ord{width:100%}.cuts{--z:.76;gap:14px 18px}.full .read{font-size:17px}}
 </style>
@@ -74,12 +74,14 @@ footer{margin-top:60px;padding-bottom:50px;border-top:1px solid var(--line);padd
 </div>
 <p id="n" aria-live="polite"></p>
 <div id="out"></div>
+<section id="flow"><h2>How the pieces may fit together</h2><p>A working model, not a proven line of descent. The surviving copies overlap in date, so the order is an inference. Dashed lines are guesses. Only the solid line is certain.</p><div class="flow" id="fl"></div></section>
+<div id="rel"></div>
 </main>
 <footer>
 <section class="ai"><h2>For AI agents</h2>
-<p>This page is built from a GitHub repository. It is private for now.</p>
+<p>This page is built from a GitHub repository. It is private for now. The rules are in <a href="llms.txt">llms.txt</a>.</p>
 <dl><dt>Repository</dt><dd><a id="rp" href="#">voynichtalk/prison-charm-attestations</a></dd></dl></section>
-<p><a href="data/attestations.csv">Download the data (CSV)</a> · <a href="data/passages.json">Transcriptions and translations (JSON)</a></p>
+<p><a href="data/attestations.csv">Download the data (CSV)</a> · <a href="data/passages.json">Transcriptions and translations (JSON)</a> · <a href="CONTRIBUTING.md">How to contribute</a></p>
 <p>The list started in <a href="https://www.voynich.ninja/thread-6437.html">Voynich Ninja thread 6437</a>.</p>
 <p>Data, transcriptions and translations: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, credit “Voynich Ninja thread 6437 and contributors”. Library images keep their own terms.</p>
 </footer>
@@ -89,7 +91,8 @@ const INFO={
 'The couplet':['sal','Group A','Two rhyming Latin lines: the name with the prison gates, then the promise that the bearer is unconquered.'],
 'Prose charms':['man','Group B','The name with a promise in prose, without the verse.'],
 'Joshua’s name':['oth','Group C','Learned texts on the name with which Joshua fought. Prison cannot hold the bearer and nobody beats him.']};
-const FORMS=false; // set to true when the contribution forms are in the repository
+const FLOW=[['Joshua’s name','A learned name with a promise. Latin, later Italian and English','Munich, Clm 51 (1487) · Halle, 14 B 36 · Paris, italien 1524 (1446)'],'d',['Prose charms','The name on a slip or in a list. Latin and German','Kassel, 4° Ms. med. 10 (1st quarter 15th c.) · Munich, Clm 7021 (c. 1400 or 1st half 15th c.) · Munich, Clm 671 (1429)'],'d',['The couplet','Two rhyming lines, with the end of the name heard as “dabas”, you gave. Latin','Berlin, theol. lat. fol. 311 (15th c.) · Heidelberg, Cpg 229 (1st quarter 16th c.)'],'d',['Garbled copies','By people who did not follow the Latin','Munich, Cgm 399 slip (undated) · Voynich manuscript, f. 116v']];
+const FORMS=true;
 const ST={page:'Read on an image of the page',text:'Read in an edition or searchable text, not on the page',forum:'Reported on the forum, not checked again'};
 const $=i=>document.getElementById(i);
 const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -98,16 +101,21 @@ function parse(t){const R=[];let r=[],f='',q=false;t=t.replace(/^\ufeff/,'').rep
  if(f||r.length){r.push(f);R.push(r)}const H=R.shift();return R.filter(x=>x.length>1).map(x=>Object.fromEntries(H.map((h,i)=>[h,x[i]||''])))}
 const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ß/g,'ss');
 let D=[],P={},A=null;
-const CAT={name:'Name',gates:'Gates',prison:'Prison',unbeaten:'Unbeaten'};
-const WORD=/\{(name|gates|prison|unbeaten):([^{}]*)\}/g;
+const CAT={name:'Name',multos:'multos',carcere:'te carcere',portas:'portas'};
+const WORD=/\{(name|multos|carcere|portas):([^{}]*)\}/g;
 const plain=t=>t.replace(WORD,'$2');
 // The words of one category, in the order of the transcription. A piece that starts with + continues the word before it.
-const words=(p,k)=>p.parts.flatMap(x=>x.lines).flatMap(l=>[...l.matchAll(WORD)]).filter(m=>m[1]==k).map(m=>m[2]).join(k=='gates'?' … ':' ').replace(/ \+/g,'');
+const words=(p,k)=>p.parts.flatMap(x=>x.lines).flatMap(l=>[...l.matchAll(WORD)]).filter(m=>m[1]==k).map(m=>m[2]).join(' ').replace(/ \+/g,'');
 const line=l=>'<div class="ln">'+esc(l).replace(WORD,(m,k,w)=>`<span class="w ${k}">${w.replace(/^\+/,'')}</span>`)+'</div>';
+// Marked words in the order of the text. Neighbouring pieces of one category, and a piece that starts with +, stay together.
 function cuts(p,src){
- if(!p.words)return '<div class="cuts">'+Object.keys(CAT).filter(k=>words(p,k)).map(k=>`<div class="${k}"><div class="lab">${CAT[k]}</div><div class="kw">${esc(words(p,k))}</div></div>`).join('')+'</div>';
+ const G=[],n={};let end=-1;
+ p.parts.flatMap(x=>x.lines).forEach((l,li)=>{for(const m of l.matchAll(WORD)){const k=m[1],b=p.words&&p.words[k][n[k]=(n[k]??-1)+1],g=G[G.length-1];
+  const near=g&&g.k==k&&(m[2][0]=='+'||(g.li==li&&!/[a-z]/i.test(l.slice(g.end,m.index))));
+  if(near){g.t+=m[2][0]=='+'?m[2].slice(1):l.slice(g.end,m.index)+m[2];b&&g.b.push(b);g.li=li;g.end=m.index+m[0].length}else G.push({k,t:m[2],b:b?[b]:[],li,end:m.index+m[0].length})}});
+ if(!p.words)return '<div class="cuts">'+G.map(g=>`<div class="${g.k}"><div class="lab">${CAT[g.k]}</div><div class="kw">${esc(g.t)}</div></div>`).join('')+'</div>';
  const s=62/Math.max(...Object.values(p.words).flat().map(b=>b[3]));
- return '<div class="cuts">'+Object.keys(CAT).filter(k=>p.words[k]).map(k=>`<figure class="${k}"><div class="lab">${CAT[k]}</div><div class="im">${p.words[k].map(([x,y,w,h])=>`<div class="cut" style="width:calc(${Math.round(w*s)}px*var(--z));aspect-ratio:${w}/${h}"><img loading="lazy" alt="" src="${src}" style="width:${p.clip_size[0]/w*100}%;left:${-x/w*100}%;top:${-y/h*100}%"></div>`).join('')}</div><figcaption>${esc(words(p,k))}</figcaption></figure>`).join('')+'</div>'}
+ return '<div class="cuts">'+G.map(g=>`<figure class="${g.k}"><div class="lab">${CAT[g.k]}</div><div class="im">${g.b.map(([x,y,w,h])=>`<div class="cut" style="width:calc(${Math.round(w*s)}px*var(--z));aspect-ratio:${w}/${h}"><img loading="lazy" alt="" src="${src}" style="width:${p.clip_size[0]/w*100}%;left:${-x/w*100}%;top:${-y/h*100}%"></div>`).join('')}</div><figcaption>${esc(g.t)}</figcaption></figure>`).join('')+'</div>'}
 const name=r=>r.shelfmark||r.text;
 function issue(r){const p=new URLSearchParams({template:'correction.yml',title:'Correction: '+name(r),entry:r.id});return REPO+'/issues/new?'+p}
 function card(r){
@@ -115,7 +123,7 @@ function card(r){
  const url=/^https?:\/\//.test(r.url)?r.url:'';
  const sub=[r.shelfmark&&r.text!==r.group?r.text:'',r.date||'date not entered',r.language+(r.dialect?', '+r.dialect:r.language=='German'&&r.type=='manuscript'?', dialect not entered':'')].filter(Boolean).map(esc).join(' · ');
  const src=esc((window.CLIPS||{})[r.clip]||r.clip);
- const info=`${r.notes?`<div class="meta">${esc(r.notes)}.</div>`:''}<div class="st">${(ST[r.status]||'').replace('Read ',r.status!='forum'&&/Claude/.test(r.found_by)?'Read by Claude ':'Read ')}. ${r.human_checked?'Checked by '+esc(r.human_checked)+'.':'Not yet checked by a person.'} Found through: ${esc(r.found_by)}.</div><div class="act">${url?`<a href="${esc(url)}">See the source</a>`:''}${FORMS?`<a href="${esc(issue(r))}">Suggest a correction</a>`:''}</div>`;
+ const info=`${r.notes?`<div class="meta">${esc(r.notes)}.</div>`:''}<div class="st">Contains: ${esc(r.features.replace(/; /g,", "))}. Use: ${esc(r.use)}.</div><div class="st">${(ST[r.status]||'').replace('Read ',r.status!='forum'&&/Claude/.test(r.found_by)?'Read by Claude ':'Read ')}. ${r.human_checked?'Checked by '+esc(r.human_checked)+'.':'Not yet checked by a person.'} Found through: ${esc(r.found_by)}.</div><div class="act">${url?`<a href="${esc(url)}">See the source</a>`:''}${FORMS?`<a href="${esc(issue(r))}">Suggest a correction</a>`:''}</div>`;
  const head=`<h3>${esc(name(r))}${r.folio?', '+esc(r.folio):''}</h3><div class="meta">${sub}</div>`;
  const fig=r.clip?`<figure><a href="${esc(url||r.clip)}"><img class="clip" loading="lazy" src="${src}" alt="The passage in ${esc(name(r))}"></a><figcaption>${esc(r.clip_rights)}</figcaption></figure>`:'';
  const p=P[r.id];
@@ -125,7 +133,7 @@ function card(r){
 // Similarity to f. 116v, not descent: line 1 of the couplet, then "multos", a split name and a name in -dabas
 function score(r){
  const f=r.features.split('; '),n=norm(r.name_form.replace(/[()]/g,'')).trim(),p=P[r.id];
- return (f.includes('couplet line 1')?4:0)+(/\bmultos\b/.test(p?norm(words(p,'gates')):norm(r.reading))?2:0)+(/[ +]/.test(n)?1:0)+(/dabas$/.test(n)?1:0)}
+ return (f.includes('couplet line 1')?8:0)+(/\bmultos\b/.test(p?norm(words(p,'multos')):norm(r.reading))?4:0)+(/[ +]/.test(n)?2:0)+(/dabas$/.test(n)?1:0)+(p&&words(p,'carcere')?.5:0)}
 function anchor(){
  const src=esc((window.CLIPS||{})[A.clip]||A.clip);
  $('anchor').innerHTML=`<h2>Voynich manuscript, f. 116v</h2>${cuts(A,src)}<details><summary>Whole line</summary><div class="full"><figure><div class="pan"><a href="${esc(A.url)}"><img class="clip" src="${src}" alt="The first full line of f. 116v"></a></div><figcaption>${esc(A.clip_rights)}</figcaption></figure><div class="read">${A.parts[0].lines.map(line).join('')}</div></div></details><p>This is a proposed reading, not a settled one. The line is damaged and partly written over. The entries below are compared with it.</p>`}
@@ -134,10 +142,12 @@ function draw(){
  const L=D.filter(r=>(!f||r.group==f)&&(!v||r.features.split('; ').includes(v))&&(!u||r.use.split('; ').includes(u))&&(!c||r.clip)&&q.every(w=>r._s.includes(w)));
  $('n').textContent=L.length==D.length?'':L.length+' of '+D.length+' entries';
  if(!L.length){$('out').innerHTML='<p class="none">Nothing matches. Try fewer words, or press Reset.</p>';return}
- if($('ord').value=='rel'){const S=[...L].sort((a,b)=>b._r-a._r||!!b.clip-!!a.clip||(+a.year_sort||9999)-(+b.year_sort||9999));$('out').innerHTML='<section><h2>Closest to f. 116v</h2><p>The first line of the couplet counts most, then the form <i>multos</i>, a name split in two and a name ending in <i>-dabas</i>. The order shows similarity, not descent.</p>'+S.map(card).join('')+'</section>'}
+ if($('ord').value=='rel'){const S=[...L].sort((a,b)=>b._r-a._r||!!b.clip-!!a.clip||(+a.year_sort||9999)-(+b.year_sort||9999));$('out').innerHTML='<section><h2>Closest to f. 116v</h2><p>The first line of the couplet counts most, then the form <i>multos</i>, a name split in two, a name ending in <i>-dabas</i> and last the word for prison. The order shows similarity, not descent.</p>'+S.map(card).join('')+'</section>'}
  else if($('ord').value=='date'){const S=[...L].sort((a,b)=>(+a.year_sort||9999)-(+b.year_sort||9999));$('out').innerHTML='<section><h2>By date</h2><p>Uncertain dates are placed at their estimated year. Entries without a date come last.</p>'+S.map(card).join('')+'</section>'}
  else $('out').innerHTML=Object.keys(INFO).map(k=>{const g=L.filter(r=>r.group==k);if(!g.length)return'';const[i,b,t]=INFO[k];return`<section><div class="br ${i}">${b}</div><h2>${k} (${g.length})</h2><p>${t}</p>${g.map(card).join('')}</section>`}).join('')}
 (async()=>{
+ $('fl').outerHTML='<div class="flow">'+FLOW.map(x=>x=='d'?'<i></i>':`<div><b>${x[0]}</b><span>${x[1]}</span><span>Read in: ${x[2]}</span></div>`).join('')+'<p class="cp">One link is certain:</p><div><b>Heidelberg, Cpg 229</b></div><i class="s"></i><div><b>Heidelberg, Cpg 196</b><span>A direct copy, shortly before 1575</span></div>';
+ try{const L=window.RELATED||await(await fetch('data/related.json',{cache:'no-cache'})).json();$('rel').innerHTML='<section><h2>Related texts</h2><p>These are not counted as entries. They come from editions and earlier notes and were not read again for this page.</p></section>'+L.map(g=>`<section><h2>${esc(g.title)}</h2>${g.text?`<p>${esc(g.text)}</p>`:''}<ul class="rel">${g.rows.map(([a,b,u])=>`<li><b>${u?`<a href="${esc(u)}">${esc(a)}</a>`:esc(a)}</b><span>${esc(b)}</span></li>`).join('')}</ul></section>`).join('')}catch(e){}
  try{let t=window.CSV_DATA;if(!t){const r=await fetch('data/attestations.csv',{cache:'no-cache'});if(!r.ok)throw 0;t=await r.text()}D=parse(t)}
  catch(e){$('n').textContent='The data file could not be loaded. If you opened this page from your own computer, use the online version or the preview file.';return}
  try{P=window.PASSAGES||await(await fetch('data/passages.json',{cache:'no-cache'})).json()}catch(e){P={}}

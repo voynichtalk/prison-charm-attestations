@@ -13,13 +13,15 @@
      65
     ]
    ],
-   "gates": [
+   "multos": [
     [
      466,
      196,
      126,
      52
-    ],
+    ]
+   ],
+   "portas": [
     [
      728,
      178,
@@ -27,20 +29,12 @@
      62
     ]
    ],
-   "prison": [
+   "carcere": [
     [
      594,
      178,
      138,
      62
-    ]
-   ],
-   "unbeaten": [
-    [
-     458,
-     240,
-     160,
-     46
     ]
    ]
   },
@@ -52,8 +46,8 @@
      "Vt Nunqua(m) captiuar(is) vel in carc(er)e detiner(is)",
      "habeas in vsu dicendi / et porta tecu(m)",
      "in Annulo hoc namen[?] Anthionadabas",
-     "[?] {name:Anthionadabas} {gates:multas} {prison:de ca(r)c(er)e} {gates:portas}",
-     "A[?] quo portatur {unbeaten:invictus} esse p(ro)batur"
+     "[?] {name:Anthionadabas} {multos:multas} {carcere:de ca(r)c(er)e} {portas:portas}",
+     "A[?] quo portatur invictus esse p(ro)batur"
     ],
     "translation": "So that you are never captured. So that you are never captured or held in prison, make a habit of saying, and carry with you in a ring, this name: Anthionadabas. Anthionadabas many gates from prison; the one by whom it is carried is proved unconquered."
    }
@@ -73,13 +67,15 @@
      92
     ]
    ],
-   "gates": [
+   "multos": [
     [
      555,
      18,
      241,
      110
-    ],
+    ]
+   ],
+   "portas": [
     [
      1112,
      50,
@@ -87,20 +83,12 @@
      96
     ]
    ],
-   "prison": [
+   "carcere": [
     [
      828,
      50,
      280,
      82
-    ]
-   ],
-   "unbeaten": [
-    [
-     662,
-     145,
-     288,
-     73
     ]
    ]
   },
@@ -108,8 +96,8 @@
    {
     "label": "",
     "lines": [
-     "{name:Arionothabas} {gates:multos} {prison:detratere} {gates:portas}",
-     "aquo proattutur {unbeaten:in victus} esse p(ro)batur",
+     "{name:Arionothabas} {multos:multos} {carcere:detratere} {portas:portas}",
+     "aquo proattutur in victus esse p(ro)batur",
      "Dißmas et gesmas in medio diurna potestas",
      "Dißmas damnatt gesmas ad astra leuatur",
      "Inparibus meritis tria pendent corpora ramis",
@@ -135,26 +123,12 @@
      52
     ]
    ],
-   "prison": [
+   "carcere": [
     [
-     145,
+     266,
      370,
-     255,
-     58
-    ]
-   ],
-   "unbeaten": [
-    [
-     662,
-     384,
-     46,
-     38
-    ],
-    [
-     36,
-     424,
-     126,
-     56
+     134,
+     54
     ]
    ]
   },
@@ -169,10 +143,497 @@
      "hiezz auch die su(n)nen ze gabaon stäte[?]",
      "sten vntz er sich rach an seine(n) vein",
      "den swer den brief bi im hat den",
-     "mag {prison:chain carcar} behab(e)n vn(d) ist {unbeaten:vn[?]}",
-     "{unbeaten:siglozz} + {name:achinnodaba} + Cont(ra) insidias"
+     "mag chain {carcere:carcar} behab(e)n vn(d) ist vn[?]",
+     "siglozz + {name:achinnodaba} + Cont(ra) insidias"
     ],
     "translation": "[End of the charm before: “… look at him + … + victor +”] Against enemies and chains and prisons. With this strong name of God the holy lord Joshua defeated seven kings, and also told the sun at Gibeon to stand still until he took revenge on his enemies. Whoever has this letter on him, no prison can hold him, and he is [unclear: perhaps “undefeated”] + achinnodaba + [Heading of the next charm: “Against snares”]"
+   }
+  ]
+ },
+ "heidelberg-cpg-196": {
+  "clip_size": [
+   1210,
+   265
+  ],
+  "words": {
+   "name": [
+    [
+     76,
+     174,
+     264,
+     48
+    ]
+   ],
+   "multos": [
+    [
+     350,
+     160,
+     142,
+     58
+    ]
+   ],
+   "carcere": [
+    [
+     508,
+     176,
+     202,
+     38
+    ]
+   ],
+   "portas": [
+    [
+     728,
+     178,
+     122,
+     64
+    ]
+   ]
+  },
+  "parts": [
+   {
+    "label": "",
+    "lines": [
+     "Vt Nu(n)qua(m) Captiuar(is)",
+     "Vt nunqua(m) captiuar(is) Vel in Carcere detiner(is) habeas in usu",
+     "dicendi (et) porta tecum in annulo hoc nome(n) Anthionadabas",
+     "Et {name:Anthionababas} {multos:multas} {carcere:de Carcere} {portas:por[?]tas} Aquo portatur",
+     "inuictus es(se) probatur"
+    ],
+    "translation": "So that you are never captured. So that you are never captured or held in prison, make a habit of saying, and carry with you in a ring, this name: Anthionadabas. And Anthionababas many gates from prison; the one by whom it is carried is proved unconquered."
+   }
+  ]
+ },
+ "heidelberg-cpg-229-charm-8": {
+  "clip_size": [
+   850,
+   460
+  ],
+  "words": {
+   "name": [
+    [
+     672,
+     328,
+     132,
+     56
+    ],
+    [
+     84,
+     374,
+     166,
+     44
+    ]
+   ]
+  },
+  "parts": [
+   {
+    "label": "",
+    "lines": [
+     "¶ De Captiuitate Valde bonu(m)",
+     "Si quis hec nomi(n)a coram Iudice deglu",
+     "tierit / nec Iudicio damnari / nec decolari",
+     "nec suspendi potest Et si suspendatur",
+     "viuet decem diebus In patibulo h(ec)",
+     "su(n)t Nomi(n)a + Alga + Algar + Algar +",
+     "Algarisma + Algarismaris + Alga",
+     "+ tetragramathon + Adonay + {name:Antio}",
+     "{name:+nadabas} + Vt lassus non fias"
+    ],
+    "translation": "On captivity, very good. If anyone swallows these names before the judge, he can be neither condemned in court nor beheaded nor hanged; and if he is hanged, he will live ten days on the gallows. These are the names: + Alga + Algar + Algar + Algarisma + Algarismaris + Alga + tetragramathon + Adonay + Antionadabas + so that you do not become weary."
+   }
+  ]
+ },
+ "munich-clm-671": {
+  "clip_size": [
+   1730,
+   1180
+  ],
+  "words": {
+   "carcere": [
+    [
+     772,
+     788,
+     260,
+     76
+    ]
+   ],
+   "name": [
+    [
+     388,
+     866,
+     488,
+     110
+    ],
+    [
+     942,
+     866,
+     194,
+     84
+    ]
+   ]
+  },
+  "parts": [
+   {
+    "label": "",
+    "lines": [
+     "+ Aurea + Oxesichen + [?] talia nomi(n)a",
+     "dei sc(ri)pta i(n) anulo arg(en)teo cu(m) iaspide (et) sub",
+     "iaspide paru(m) radicis perme[?] si gustau(er)it ex illa",
+     "Epilenticus de mo(r)bo Caduco lib(er)abit(ur) + deb",
+     "algut + Guttam + Malachim + Si q(ui)s hec no(m)i(n)a",
+     "s(em)p(er)[?] secu(m) po(r)tau(er)it i(n) prelio s(em)p(er)[?] i(n)uict(us) erit + Anap",
+     "hetes + acphet + ephaten + Est ecia(m) nome(n)",
+     "dei ineffabile p(er) q(uo)d Iosue deuicit septe(m) reges",
+     "(et) fecit sta(r)e solem si q(ui)s sup(er) se illud gestau(er)it",
+     "inuict(us) p(er)ma(n)ebit (et) {carcere:Carce(r)} eum r(e)tine(re) non p[?]",
+     "pote(r)it + {name:Anchio[?]nada} + {name:basa} + Si q(ui)s v(er)o illud",
+     "nome(n) sup(er) se gestau(er)it Iram a se reppellit",
+     "(et) leticiam addit + Gedeon"
+    ],
+    "translation": "+ Aurea + Oxesichen + … such names of God written in a silver ring with a jasper, and under the jasper a little of the root [?]; if an epileptic tastes of it, he will be freed from the falling sickness. + Debalgut + Guttam + Malachim + If anyone always carries these names with him in battle, he will always be unconquered. + Anaphetes + acphet + ephaten + There is also an ineffable name of God, by which Joshua defeated seven kings and made the sun stand still. If anyone wears it on him, he will remain unconquered and prison will not be able to hold him. + Anchionada + basa + But if anyone wears that name on him, it drives anger away from him and adds joy. + Gedeon"
+   }
+  ]
+ },
+ "munich-clm-51": {
+  "clip_size": [
+   990,
+   590
+  ],
+  "words": {
+   "name": [
+    [
+     512,
+     266,
+     206,
+     70
+    ],
+    [
+     32,
+     322,
+     172,
+     76
+    ],
+    [
+     378,
+     314,
+     338,
+     70
+    ],
+    [
+     32,
+     380,
+     78,
+     52
+    ]
+   ],
+   "carcere": [
+    [
+     510,
+     418,
+     126,
+     48
+    ]
+   ]
+  },
+  "parts": [
+   {
+    "label": "",
+    "lines": [
+     "No(men) cu(m) quo Josue Pugnauit",
+     "[H]oc est nome(n) cu(m) quo Josue fecit",
+     "Stare solem in loco suo (con)t(ra) na(tura)m",
+     "p(ro)priam quo Gabonitas et [?]2 reges",
+     "deuicit Et hoc est nome(n) magnu(m) vir",
+     "tuosu(m) terribile et timendu(m) / [?]{name:bathanodo}",
+     "{name:+balyzlior} Et alit(er) {name:bathycoiodohaliz}",
+     "{name:+hat}. Et hoc dat vindicta(m) de Inimicis",
+     "Et quicu(m)q(ue) secu(m) portauerit {carcere:Carcer} no(n) eu(m)",
+     "tenere poterit nec in bello pot(er)it ab aliquo",
+     "superari. Nome(n) q(uo)d creator de"
+    ],
+    "translation": "The name with which Joshua fought. This is the name with which Joshua made the sun stand in its place, against its own nature, when he defeated the Gibeonites and [?]2 kings. And this is a great, powerful, terrible and fearful name: bathanodobalyzlior, and otherwise bathycoiodohalizhat. And this gives vengeance on enemies. And whoever carries it with him, prison will not be able to hold him, nor can he be overcome by anyone in war. [Heading of the next entry: “The name that the Creator …”]"
+   }
+  ]
+ },
+ "kassel-4-ms-med-10": {
+  "clip_size": [
+   1040,
+   130
+  ],
+  "words": {
+   "name": [
+    [
+     690,
+     48,
+     138,
+     60
+    ],
+    [
+     846,
+     46,
+     152,
+     52
+    ]
+   ],
+   "carcere": [
+    [
+     506,
+     86,
+     108,
+     40
+    ]
+   ]
+  },
+  "parts": [
+   {
+    "label": "",
+    "lines": [
+     "¶ Si quis hec no(m)i(n)a nota fideliter tempta .",
+     "secu(m) p(or)tau(er)it . i(n)victus p(er)manebit + {name:Archia} + {name:nadabas} +",
+     "eciam no(n) potest detineri in {carcere:carc(er)e}"
+    ],
+    "translation": "If anyone [in red: “note: try it faithfully”] carries these names with him, he will remain unconquered + Archia + nadabas + also he cannot be held in prison."
+   }
+  ]
+ },
+ "berlin-theol-lat-fol-311": {
+  "clip_size": [
+   1475,
+   250
+  ],
+  "words": {
+   "name": [
+    [
+     98,
+     4,
+     682,
+     136
+    ]
+   ],
+   "multos": [
+    [
+     806,
+     4,
+     234,
+     104
+    ]
+   ],
+   "carcere": [
+    [
+     1046,
+     6,
+     290,
+     122
+    ]
+   ],
+   "portas": [
+    [
+     1336,
+     54,
+     130,
+     86
+    ]
+   ]
+  },
+  "parts": [
+   {
+    "label": "",
+    "lines": [
+     "+ {name:Anthiona dabas} + {multos:multas} {carcere:d[?]ar[?]c[?]} {portas:por[…]}",
+     "+ A quo portat(ur) + euict(us) esse p(ro)bat(ur) +"
+    ],
+    "translation": "Anthiona dabas many [blotted] gates [end cut off]; the one by whom it is carried is proved [written “euictus”, for “invictus”, unconquered]."
+   }
+  ]
+ },
+ "halle-14-b-36-f248r": {
+  "clip_size": [
+   901,
+   320
+  ],
+  "words": {
+   "name": [
+    [
+     448,
+     132,
+     280,
+     44
+    ]
+   ],
+   "carcere": [
+    [
+     464,
+     176,
+     82,
+     30
+    ]
+   ]
+  },
+  "parts": [
+   {
+    "label": "",
+    "lines": [
+     "honorifice in om(n)i vita sua De Alio nomine",
+     "[I]stud est vnu(m) nome(n) aliud s(an)c(t)issimu(m) creatoris : cu(m) quo Josue fecit",
+     "stare solem in suo loco cont(ra) sua(m) na(turam) [?] q(ua)n(do) d(e)uicit gaboni(t)as : et",
+     "xxij reges in prelio : Quia istud nome(n) e(st) s(an)c(tu)m t(er)ribile (et) timorosum",
+     "et est magne p(otes)tatis . Et est istud {name:hachyonotabalzhar} . Et q(ui)cu(m)q(ue)",
+     "ip(su)m portau(er)it scriptu(m) : si fu(er)it captus : {carcere:carcer} no(n) poterit eu(m) retinere",
+     "nec deuincet(ur) in p(re)lio ab aliquo : et dabit ei vindicta(m) de suis inimicis",
+     "Et erit deus in adiutoriu(m) eius : si custodierit ip(su)m caste et mu(n)de : et",
+     "cu(m) reuerentia . Aliud nomen"
+    ],
+    "translation": "[End of the entry before: “… honourably all his life”] On another name. This is one other most holy name of the Creator, with which Joshua made the sun stand in its place, against its nature, when he defeated the Gibeonites and 22 kings in battle. For this name is holy, terrible and fearful, and is of great power. And it is hachyonotabalzhar. And whoever carries it written, if he is captured, prison will not be able to keep him, nor will he be defeated in battle by anyone; and it will give him vengeance on his enemies. And God will be his help, if he keeps it chastely and purely and with reverence. [Heading: “Another name”]"
+   }
+  ]
+ },
+ "halle-14-b-36-f379v": {
+  "clip_size": [
+   905,
+   860
+  ],
+  "words": {
+   "name": [
+    [
+     616,
+     168,
+     262,
+     48
+    ],
+    [
+     134,
+     222,
+     148,
+     68
+    ],
+    [
+     130,
+     272,
+     370,
+     66
+    ],
+    [
+     634,
+     270,
+     246,
+     68
+    ],
+    [
+     148,
+     328,
+     186,
+     76
+    ],
+    [
+     540,
+     328,
+     340,
+     58
+    ],
+    [
+     148,
+     394,
+     88,
+     46
+    ],
+    [
+     414,
+     622,
+     456,
+     72
+    ],
+    [
+     238,
+     678,
+     446,
+     60
+    ],
+    [
+     132,
+     730,
+     444,
+     76
+    ],
+    [
+     760,
+     738,
+     106,
+     52
+    ],
+    [
+     138,
+     794,
+     326,
+     64
+    ]
+   ],
+   "carcere": [
+    [
+     320,
+     550,
+     128,
+     44
+    ]
+   ]
+  },
+  "parts": [
+   {
+    "label": "Main entry",
+    "lines": [
+     "Hoc est nomen per quod Iosue fecit solem",
+     "in loco suo stare contra naturam propriam",
+     "quando deuicit 24 Reges Gambonitam[?]",
+     "Alibi legi magnu(m) nome(n) {name:Hathenobath}",
+     "{name:+lislyar} 18 et quinome(n)[?] magnu(m) et Terribilis",
+     "{name:Bacionodibabsar} 15 vel {name:Hadiyenoda}",
+     "{name:+balizlyar} 19 vel alias . {name:Hachicciodabalis}",
+     "{name:+har} 19[?] Et hoc nome(n) dat uindicta(m)",
+     "de Inimicis [?] non pot[?]nt tenere",
+     "nec in bello ab aliquo poterit deuinci et",
+     "liberat a {carcere:Carcere} ."
+    ],
+    "translation": "This is the name by which Joshua made the sun stand in its place, against its own nature, when he defeated 24 kings, the Gibeonites [?]. Elsewhere I read the great name Hathenobathlislyar, 18, and [?] great and terrible Bacionodibabsar, 15, or Hadiyenodabalizlyar, 19, or else Hachicciodabalishar, 19 [?]. And this name gives vengeance on enemies; [?] will not be able to hold, nor can he be defeated in war by anyone, and it frees from prison."
+   },
+   {
+    "label": "Further down the page",
+    "lines": [
+     "+ Alibi habet(ur) {name:Bachionada dahozbar}",
+     "v(e)l {name:Bachiozo dabalihac} alias",
+     "{name:Bachionode Lalizliar} 19 et aliter {name:Bachi}",
+     "{name:+coredo belezliar} . 19"
+    ],
+    "translation": "Elsewhere it is given as Bachionada dahozbar, or Bachiozo dabalihac, or else Bachionode Lalizliar, 19, and otherwise Bachicoredo belezliar, 19."
+   }
+  ]
+ },
+ "paris-bnf-italien-1524": {
+  "clip_size": [
+   1060,
+   495
+  ],
+  "words": {
+   "name": [
+    [
+     40,
+     272,
+     170,
+     52
+    ]
+   ]
+  },
+  "parts": [
+   {
+    "label": "",
+    "lines": [
+     "Celion . questo e . cierto nome che se dicie hauer dato dio",
+     "A Moises nel monte sinai / et comandogli che in ciaschuna",
+     "necessita inuocasse dio per questo nome et cosi da niun",
+     "periculo sarebbe uinto .",
+     "{name:Albabona} / questo nome se dicie hauer dato dio ad Iosue[?] / il",
+     "quale fu ossidiato dai Re / ciascuno adunq(ue) portando",
+     "seco questo nome et ricordandosene [?] in battaglia",
+     "stara senza periculo per lauitorio didio"
+    ],
+    "translation": "Celion. This is a certain name that God is said to have given to Moses on Mount Sinai, and he commanded him to call on God by this name in every need, and so he would be overcome by no danger. Albabona: this name God is said to have given to Joshua, who was besieged by the kings. So anyone carrying this name with him and remembering it [?] in battle will be without danger, with the help of God."
    }
   ]
  }

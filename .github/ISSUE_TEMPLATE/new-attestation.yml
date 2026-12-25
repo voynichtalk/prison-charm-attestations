@@ -1,0 +1,33 @@
+name: Report a new attestation
+description: A manuscript or printed book that is not in the list yet
+title: "New: "
+labels: ["new attestation"]
+body:
+  - type: input
+    id: shelfmark
+    attributes: {label: Library and shelfmark (or printed book)}
+    validations: {required: true}
+  - type: input
+    id: folio
+    attributes: {label: Folio or page}
+    validations: {required: true}
+  - type: input
+    id: date
+    attributes: {label: Date and dialect, description: "Say where this comes from, for example the Handschriftencensus."}
+  - type: textarea
+    id: reading
+    attributes: {label: Exact wording, description: "As written on the page. Use … for words you leave out, round brackets for expanded abbreviations and [?] for what you cannot read."}
+    validations: {required: true}
+  - type: input
+    id: evidence
+    attributes: {label: Link to the exact page image, placeholder: "https://"}
+    validations: {required: true}
+  - type: dropdown
+    id: checked
+    attributes:
+      label: Has a person compared this with the page image?
+      options: ["Yes, I looked at the page myself", "No, not checked by a person"]
+    validations: {required: true}
+  - type: input
+    id: ai
+    attributes: {label: Which AI was used, if any}
