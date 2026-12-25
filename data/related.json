@@ -1,27 +1,32 @@
 [
  {
   "title": "Later versions of Joshua’s name",
-  "text": "The name and its promise lived on in later magic books. These come from editions and were not read on the page.",
+  "text": "The name lived on in later magic books, sometimes with its promise. The Hebrew text was read by Claude on the scan; the others come from editions and were not read on the page.",
   "rows": [
    [
-    "London, Sloane 3846 (16th c., English)",
+    "London, Sloane 3846, f. 158r (16th c., English)",
     "Bachianodobalizlior: prison may not hold him, and he is not overcome in battle",
     "https://www.esotericarchives.com/raziel/raziel.htm"
    ],
    [
-    "London, Sloane 3826 (16th c., English)",
+    "London, Sloane 3826, f. 57v (16th c., English)",
     "The same text",
     "https://www.digital-brilliance.com/contributed/Karr/Solomon/57-83.pdf"
    ],
    [
-    "Washington, Folger V.b.26 (c. 1580)",
-    "Bachionodo balizlior; Hachionada balizer: the same promise",
-    ""
+    "Washington, Folger V.b.26 (c. 1580), transcript pp. 41–42",
+    "hachio . nad[a] valislior, or hachionada + balizer: Joshua’s name, used to bind a spirit. No promise about prison or battle",
+    "https://www.esotericarchives.com/folger/v_b_26_transcription.pdf#page=41"
    ],
    [
     "Semiphoras und Schemhamphoras (printed 1686)",
     "bachando, beltzlior, dealzhat: vengeance only",
     "https://esotericarchives.com/moses/67moses2.htm"
+   ],
+   [
+    "New York, Jewish Theological Seminary, MS 8117, f. 90r (17th–18th c., Hebrew)",
+    "Joshua’s name in two forms, not yet read with certainty: revenge on enemies, and the bearer can’t be held in prison or beaten in war. Found by Edward Bozzard with ChatGPT; checked on the scan by Claude",
+    "https://makor.primo.exlibrisgroup.com/discovery/delivery/01JTS_INST:01JTS/990000767890107706#1357552490007706"
    ]
   ]
  },
@@ -31,13 +36,18 @@
   "rows": [
    [
     "Sworn Book of Honorius",
-    "Achionadabir, Achionodabir, Athionadabir, directly after Adonay",
+    "Achionadabir, Achionodabir, Athionadabir (Royal 17 A XLII, f. 61v), directly after Adonay",
     "https://www.esotericarchives.com/juratus/juratus.htm"
    ],
    [
     "Berengar Ganell, Summa sacre magice (1346)",
     "Athyonodabazar, no. 19 of the 72 names",
     "https://sourcelibrary.org/book/liber-juratus-honorii-sworn-book-of-honorius-attr/page/6959359e3b43cb6630c913f9"
+   ],
+   [
+    "Berengar Ganell, Liber trium animarum, prayer 18 (Kassel, 4° Ms. astron. 3)",
+    "Atyonodabyr, right after “vinces bella” (you will win wars), in a prayer. No prison. Pointed out by Edward Bozzard with ChatGPT; checked in the edition by Claude",
+    "https://www.esotericarchives.com/ganell/liber_trium_animarum_working_JHP.pdf#page=20"
    ],
    [
     "Glossulae on the Liber imaginum lune",
@@ -89,6 +99,11 @@
     "Kassel, 8° Ms. med. 11, roll (end 14th c.)",
     "The herb solsequium, carried in chains or in prison",
     ""
+   ],
+   [
+    "St Gallen, VadSlg MS 334, p. 21",
+    "The seventh Semiphoras of Moses: other holy names, called on to be freed from chains or prison. Pointed out by Edward Bozzard with ChatGPT; checked in the edition by Claude",
+    "https://www.esotericarchives.com/solomon/VSG334_transcription.pdf#page=41"
    ],
    [
     "Marbod’s book of stones",
