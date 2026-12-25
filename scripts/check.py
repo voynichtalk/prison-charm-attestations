@@ -2,7 +2,7 @@
 import csv, json, re, sys
 from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
-COLS = "id group type text shelfmark folio date year_sort language dialect reading name_form features use status human_checked url clip clip_rights found_by notes".split()
+COLS = "id group type text shelfmark folio date year_sort language dialect reading name_form features use status read_by human_checked url clip clip_rights found_by notes".split()
 ALLOWED = {
     "group": {"The couplet", "Prose charms", "Joshua’s name", "Other uses of the name"},
     "type": {"source text", "manuscript", "print"},
@@ -31,6 +31,10 @@ def check(path=ROOT / "data/attestations.csv"):
             for k, ok in LISTS.items():
                 for v in r[k].split("; "):
                     if v not in ok: bad(f"{k} has '{v}', expected: {', '.join(sorted(ok))}")
+            for v in filter(None, r["read_by"].split("; ")):
+                q = v.split("|")
+                if len(q) != 4 or q[1] not in ("all", "name", "parts") or not q[3].startswith("https://"):
+                    bad(f"read_by has '{v}', expected: name|all, name or parts|link text|https://...")
             for k in ("text", "reading", "name_form", "found_by"):
                 if not r[k].strip(): bad(f"{k} is empty")
             if r["type"] == "manuscript":

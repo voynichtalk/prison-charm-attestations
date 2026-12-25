@@ -13,7 +13,7 @@ Rules
 2. Every new or changed reading needs a link to the exact page image or source. Open it before you cite it.
 3. Transcribe what is on the page, not what the text family usually says. Neighbouring copies differ in small ways, and those differences are the point of this list. Mark what you can't read with [?].
 4. Say how you read it: on the page image, in searchable text, or only expected because the manuscript contains the same work. "Only expected" is not enough for a row in the data.
-5. Leave human_checked empty. Only a person who looked at the page may put their name there.
+5. If a person published a reading of the passage, name them in read_by with a link to it. Leave human_checked empty. Only a person who looked at the page may put their name there.
 6. Don't get around logins, paywalls or robot checks on library sites. Ask your user to open the page.
 7. If you add a clip, name the library in clip_rights, with the reuse terms as far as known.
 8. Check for duplicates first. The same manuscript can be written in several ways (Cgm 415 = BSB Cgm 415).

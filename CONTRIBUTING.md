@@ -34,6 +34,7 @@ All entries are in `data/attestations.csv`. Open a pull request against `main`. 
 | `features` | One or more of `couplet line 1`, `couplet line 2`, `prison`, `unbeaten`, `Joshua`, `court`, `crosses`, `healing`, `name only`, separated by `; ` |
 | `use` | `carried`, `ring`, `swallowed` or `not stated` |
 | `status` | `page` = read on an image, by a person or an AI; `text` = read in an edition or searchable text; `forum` = reported on the forum |
+| `read_by` | Whose published readings the transcription is based on, each as `name\|scope\|link text\|link`, separated by `; `. Scope is `all`, `name` (only the magic name) or `parts`. Link to the post, article or catalogue. Leave empty if there is none |
 | `human_checked` | Name of the person who compared the reading with the page. Never filled in by an AI |
 | `url` | Link to the page or manuscript |
 | `clip`, `clip_rights` | The image of the passage, and the library with its terms as far as known |
