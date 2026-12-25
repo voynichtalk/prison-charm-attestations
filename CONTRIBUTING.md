@@ -23,7 +23,7 @@ All entries are in `data/attestations.csv`. Open a pull request against `main`. 
 | Column | Meaning |
 | --- | --- |
 | `id` | Short permanent name. Don't change it |
-| `group` | `The couplet`, `Prose charms` or `Joshua’s name` |
+| `group` | `The couplet`, `Prose charms`, `Joshua’s name` or `Other uses of the name` |
 | `type` | `source text`, `manuscript` or `print` |
 | `text`, `shelfmark`, `folio` | What it is and where the passage stands |
 | `language` | `German` (including Low German), `Dutch`, `Latin`, `French` and so on |
@@ -31,7 +31,7 @@ All entries are in `data/attestations.csv`. Open a pull request against `main`. 
 | `year_sort` | One year, only for sorting. An estimate if the date is a range |
 | `reading` | The wording as on the page, or a short description where there is no quotation |
 | `name_form` | The magic name as written on the page |
-| `features` | One or more of `couplet line 1`, `couplet line 2`, `prison`, `unbeaten`, `Joshua`, `court`, separated by `; ` |
+| `features` | One or more of `couplet line 1`, `couplet line 2`, `prison`, `unbeaten`, `Joshua`, `court`, `crosses`, `healing`, `name only`, separated by `; ` |
 | `use` | `carried`, `ring`, `swallowed` or `not stated` |
 | `status` | `page` = read on an image, by a person or an AI; `text` = read in an edition or searchable text; `forum` = reported on the forum |
 | `human_checked` | Name of the person who compared the reading with the page. Never filled in by an AI |
@@ -52,6 +52,7 @@ An entry can have a passage in `data/passages.json`, stored under its `id`: tran
 - **Lines:** everything visible in the clip, letter by letter, one item per line of the manuscript. Expand abbreviations in round brackets and put [?] after a doubtful letter. Long s is written as s. A small e above a vowel is written ä, ö or ü, a small o above u as ů.
 - **Lines cut through** at the edge of a clip are left out.
 - **Key words:** mark only words that match the Voynich line: `{name:…}` for the name, `{multos:…}`, `{carcere:…}` for *te car cere* (*de carcere*, *carcer*, *carcar*) and `{portas:…}`. The page shows the cut-outs in the order of the text. If a word occurs twice, mark the one in the couplet or in the promise.
+- **Crosses:** copy every cross on the page as `+`, and add `crosses` to `features`.
 - **The second line of the couplet** has no match in the Voynich line. Record it in `features`, not as a key word.
 - **A word over two lines:** mark both pieces and give each its own box. Start the second piece with `+`: `{name:Antio}` and `{name:+nadabas}`.
 - **Missing words:** leave the category out. Never fill it from another copy.

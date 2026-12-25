@@ -4,13 +4,13 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 COLS = "id group type text shelfmark folio date year_sort language dialect reading name_form features use status human_checked url clip clip_rights found_by notes".split()
 ALLOWED = {
-    "group": {"The couplet", "Prose charms", "Joshua’s name"},
+    "group": {"The couplet", "Prose charms", "Joshua’s name", "Other uses of the name"},
     "type": {"source text", "manuscript", "print"},
     "language": {"German", "Dutch", "Latin", "French", "Greek", "Czech", "English", "Italian", "Spanish", "Other"},
     "status": {"page", "text", "forum"},
 }
 LISTS = {
-    "features": {"couplet line 1", "couplet line 2", "prison", "unbeaten", "Joshua", "court"},
+    "features": {"couplet line 1", "couplet line 2", "prison", "unbeaten", "Joshua", "court", "crosses", "healing", "name only"},
     "use": {"carried", "ring", "swallowed", "not stated"},
 }
 def check(path=ROOT / "data/attestations.csv"):

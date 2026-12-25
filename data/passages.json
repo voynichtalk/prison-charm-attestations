@@ -45,11 +45,11 @@
      "¶ Vt nu(n)qua(m) Captiuar(is)",
      "Vt Nunqua(m) captiuar(is) vel in carc(er)e detiner(is)",
      "habeas in vsu dicendi / et porta tecu(m)",
-     "in Annulo hoc namen[?] Anthionadabas",
-     "[?] {name:Anthionadabas} {multos:multas} {carcere:de ca(r)c(er)e} {portas:portas}",
-     "A[?] quo portatur invictus esse p(ro)batur"
+     "in Annulo hoc nomen Anthionadabas",
+     "No(men)[?] {name:Anthionadabas} {multos:multas} {carcere:de ca(r)c(er)e} {portas:portas}",
+     "Et quo portatur invictus esse p(ro)batur"
     ],
-    "translation": "So that you are never captured. So that you are never captured or held in prison, make a habit of saying, and carry with you in a ring, this name: Anthionadabas. Anthionadabas many gates from prison; the one by whom it is carried is proved unconquered."
+    "translation": "So that you may never be captured. So that you may never be captured or held in prison, make a habit of saying, and carry with you in a ring, this name: Anthionadabas. The name [?] Anthionadabas [opens?] many doors of prison, and the one by whom it is carried is proved invincible."
    }
   ]
  },
@@ -105,7 +105,7 @@
      "Dismas saluat(ur) gesmas vero damnificatur",
      ". D . thetragra(m)maton ."
     ],
-    "translation": "Arionothabas many [garbled: “from prison”] gates; the one by whom it is [garbled: “carried”] is proved unconquered. Dismas and Gesmas, in the middle the daily [for “divine”] power. Dismas is damned, Gesmas is raised to the stars. With unequal merits three bodies hang on the branches: Dismas and Gesmas, in the middle the divine power. Dismas is saved, but Gesmas is condemned. D. Tetragrammaton."
+    "translation": "Arionothabas many [garbled: “from prison”] doors; the one by whom it is [garbled: “carried”] is proved invincible. Dismas and Gesmas, in the middle the daily [for “divine”] power. Dismas is damned, Gesmas is raised to the stars. With unequal merits three bodies hang on the branches: Dismas and Gesmas, in the middle the divine power. Dismas is saved, but Gesmas is condemned. D. Tetragrammaton."
    }
   ]
  },
@@ -199,7 +199,7 @@
      "Et {name:Anthionababas} {multos:multas} {carcere:de Carcere} {portas:por[?]tas} Aquo portatur",
      "inuictus es(se) probatur"
     ],
-    "translation": "So that you are never captured. So that you are never captured or held in prison, make a habit of saying, and carry with you in a ring, this name: Anthionadabas. And Anthionababas many gates from prison; the one by whom it is carried is proved unconquered."
+    "translation": "So that you are never captured. So that you are never captured or held in prison, make a habit of saying, and carry with you in a ring, this name: Anthionadabas. And Anthionababas many doors out of prison; the one by whom it is carried is proved invincible."
    }
   ]
  },
@@ -275,8 +275,8 @@
    {
     "label": "",
     "lines": [
-     "+ Aurea + Oxesichen + [?] talia nomi(n)a",
-     "dei sc(ri)pta i(n) anulo arg(en)teo cu(m) iaspide (et) sub",
+     "+ Aurea + Oxasichen[?] + Et alia nomi(n)a",
+     "dei sc(ul)pta i(n) anulo arg(en)teo cu(m) iaspide (et) sub",
      "iaspide paru(m) radicis perme[?] si gustau(er)it ex illa",
      "Epilenticus de mo(r)bo Caduco lib(er)abit(ur) + deb",
      "algut + Guttam + Malachim + Si q(ui)s hec no(m)i(n)a",
@@ -285,11 +285,11 @@
      "dei ineffabile p(er) q(uo)d Iosue deuicit septe(m) reges",
      "(et) fecit sta(r)e solem si q(ui)s sup(er) se illud gestau(er)it",
      "inuict(us) p(er)ma(n)ebit (et) {carcere:Carce(r)} eum r(e)tine(re) non p[?]",
-     "pote(r)it + {name:Anchio[?]nada} + {name:basa} + Si q(ui)s v(er)o illud",
+     "pote(r)it + {name:Anchionada} + {name:basa} + Si q(ui)s v(er)o illud",
      "nome(n) sup(er) se gestau(er)it Iram a se reppellit",
      "(et) leticiam addit + Gedeon"
     ],
-    "translation": "+ Aurea + Oxesichen + … such names of God written in a silver ring with a jasper, and under the jasper a little of the root [?]; if an epileptic tastes of it, he will be freed from the falling sickness. + Debalgut + Guttam + Malachim + If anyone always carries these names with him in battle, he will always be unconquered. + Anaphetes + acphet + ephaten + There is also an ineffable name of God, by which Joshua defeated seven kings and made the sun stand still. If anyone wears it on him, he will remain unconquered and prison will not be able to hold him. + Anchionada + basa + But if anyone wears that name on him, it drives anger away from him and adds joy. + Gedeon"
+    "translation": "+ Aurea + Oxasichen [?] + and other names of God engraved in a silver ring with a jasper, and under the jasper a little of the root [?]; if an epileptic tastes of it, he will be freed from the falling sickness. + Debalgut + Guttam + Malachim + If anyone always carries these names with him in battle, he will always be unconquered. + Anaphetes + acphet + ephaten + There is also an ineffable name of God, by which Joshua defeated seven kings and made the sun stand still. If anyone wears it on him, he will remain unconquered and prison will not be able to hold him. + Anchionada + basa + But if anyone wears that name on him, it drives anger away from him and adds joy. + Gedeon"
    }
   ]
  },
@@ -438,10 +438,10 @@
    {
     "label": "",
     "lines": [
-     "+ {name:Anthiona dabas} + {multos:multas} {carcere:d[?]ar[?]c[?]} {portas:por[…]}",
-     "+ A quo portat(ur) + euict(us) esse p(ro)bat(ur) +"
+     "+ {name:Anthiona dabas} + {multos:multas} {carcere:de […]arc(er)[…]} {portas:portas} +",
+     "+ A quo portat(ur) + e(n)uict(us) esse p(ro)bat(ur) +"
     ],
-    "translation": "Anthiona dabas many [blotted] gates [end cut off]; the one by whom it is carried is proved [written “euictus”, for “invictus”, unconquered]."
+    "translation": "Anthiona, you gave many doors (out of the prison); the one by whom this is carried is proved invincible."
    }
   ]
  },
@@ -634,6 +634,88 @@
      "stara senza periculo per lauitorio didio"
     ],
     "translation": "Celion. This is a certain name that God is said to have given to Moses on Mount Sinai, and he commanded him to call on God by this name in every need, and so he would be overcome by no danger. Albabona: this name God is said to have given to Joshua, who was besieged by the kings. So anyone carrying this name with him and remembering it [?] in battle will be without danger, with the help of God."
+   }
+  ]
+ },
+ "munich-clm-671-f42v": {
+  "clip_size": [
+   1750,
+   460
+  ],
+  "words": {
+   "name": [
+    [
+     705,
+     22,
+     655,
+     122
+    ]
+   ]
+  },
+  "parts": [
+   {
+    "label": "",
+    "lines": [
+     "¶ V(e)l sic scribe + {name:achiona dabat} ad papi(ru)m",
+     "(et) p(er)finge Cultello (et) fac pacie(n)te(m) Ced",
+     "ula(m) po(r)tare ad Crucifixu(m) (et) ibi orare",
+     "ne(n)[?] loq(ue)ndo in itinere te(r) or(ation)e(m) d(omi)nica(m) et",
+     "te(r) salutac(i)o(n)e(m) angelica(m)"
+    ],
+    "translation": "Or write + achiona dabat on paper like this, and pierce it with a knife, and have the patient carry the slip to a crucifix and pray there, without speaking on the way: three times the Our Father and three times the Hail Mary."
+   }
+  ]
+ },
+ "munich-clm-671-f180v": {
+  "clip_size": [
+   1240,
+   1770
+  ],
+  "words": {
+   "name": [
+    [
+     256,
+     100,
+     690,
+     166
+    ]
+   ]
+  },
+  "parts": [
+   {
+    "label": "",
+    "lines": [
+     "[…] {name:Anthyonodabas} + […]"
+    ],
+    "translation": "A name in the outer ring of the drawing. Among the words inside the circle are “Agnus dei”, lamb of God, and “filius”, son. The rest of the ring is not transcribed yet."
+   }
+  ]
+ },
+ "kassel-4-ms-astron-3": {
+  "clip_size": [
+   925,
+   130
+  ],
+  "words": {
+   "name": [
+    [
+     246,
+     68,
+     242,
+     38
+    ]
+   ]
+  },
+  "parts": [
+   {
+    "label": "",
+    "lines": [
+     "[H]a . theos . onay . el . xp(istu)s . on . raby . alpha (et) o . baruch . agla . leta",
+     "mynyn . adon . joth . quyesteron . tunayon . yalgal . ysyston . sap",
+     "soyny . thetebar . {name:athyonodabazar} . lau[?]quyryn . geuer . athedyon .",
+     "onoytheon . nomyx . oristyon . sanathyel . vabalganarytyn . laua"
+    ],
+    "translation": "A list of divine names, not translated."
    }
   ]
  }

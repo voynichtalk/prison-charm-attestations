@@ -50,7 +50,7 @@ summary{cursor:pointer;padding:10px 0;width:fit-content;font-size:15px;text-deco
 @media(min-width:820px){.full{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
 h4{font-size:15px;margin:0 0 4px}.full .read{margin:0 0 12px;max-width:68ch}.ln{padding-left:1.2em;text-indent:-1.2em}
 .w{color:var(--c)}
-.flow{display:grid;justify-items:center;max-width:760px;margin:16px 0 0}.flow div{border:1px solid var(--line);background:var(--card);border-radius:6px;padding:12px 16px;width:100%;max-width:520px}.flow b{display:block;font-size:17px}.flow span{display:block;font-size:14px;color:var(--mut)}.flow i{font-style:normal;font-size:14px;color:var(--mut);border-left:2px dashed var(--mut);padding:13px 0;margin:4px 0;width:0;white-space:nowrap}.cp{margin:26px 0 10px;color:var(--mut)}.flow i.s{border-left-style:solid}.flow i em{display:inline-block;transform:translateY(0);font-style:normal}.rel{list-style:none;margin:10px 0 0;padding:0}.rel li{border-top:1px solid var(--line);padding:10px 0;max-width:80ch}.rel b{font-weight:600}.rel span{display:block;color:var(--mut);font-size:15px}footer{margin-top:60px;padding-bottom:50px;border-top:1px solid var(--line);padding-top:22px;font-size:15px}footer p{max-width:68ch}
+.rel{list-style:none;margin:10px 0 0;padding:0}.rel li{border-top:1px solid var(--line);padding:10px 0;max-width:80ch}.rel b{font-weight:600}.rel span{display:block;color:var(--mut);font-size:15px}footer{margin-top:60px;padding-bottom:50px;border-top:1px solid var(--line);padding-top:22px;font-size:15px}footer p{max-width:68ch}
 .none{padding:40px 0}
 @media(max-width:640px){.bar{position:static;display:grid;grid-template-columns:1fr 1fr}.bar label{min-width:0}#q,#fam,#feat,#use,#ord{width:100%}.cuts{--z:.76;gap:14px 18px}.full .read{font-size:17px}}
 </style>
@@ -58,7 +58,7 @@ h4{font-size:15px;margin:0 0 4px}.full .read{margin:0 0 12px;max-width:68ch}.ln{
 <body>
 <header>
 <h1>The Anthionadabas prison charm: known attestations</h1>
-<p>“Anthionadabas, many gates from prison; whoever carries it is proved unconquered.” This Latin charm was meant to keep its bearer out of prison. The first full line on f. 116v of the Voynich manuscript looks like a garbled copy of it. This page collects the copies and relatives we know of, with the exact wording and a link to the page.</p>
+<p>“Anthiona, you gave many doors out of prison; the one by whom this is carried is proved invincible.” This Latin charm was meant to keep its bearer out of prison. The first full line on f. 116v of the Voynich manuscript looks like a version of it. This page collects the copies and relatives we know of, with the exact wording and a link to the page.</p>
 <p id="tot"></p>
 <section id="anchor" aria-label="Voynich manuscript, f. 116v"></section>
 </header>
@@ -74,7 +74,6 @@ h4{font-size:15px;margin:0 0 4px}.full .read{margin:0 0 12px;max-width:68ch}.ln{
 </div>
 <p id="n" aria-live="polite"></p>
 <div id="out"></div>
-<section id="flow"><h2>How the pieces may fit together</h2><p>A working model, not a proven line of descent. The surviving copies overlap in date, so the order is an inference. Dashed lines are guesses. Only the solid line is certain.</p><div class="flow" id="fl"></div></section>
 <div id="rel"></div>
 </main>
 <footer>
@@ -89,10 +88,10 @@ h4{font-size:15px;margin:0 0 4px}.full .read{margin:0 0 12px;max-width:68ch}.ln{
 <script>
 const REPO='https://github.com/voynichtalk/prison-charm-attestations';
 const INFO={
-'The couplet':['sal','Group A','Two rhyming Latin lines: the name with the prison gates, then the promise that the bearer is unconquered.'],
+'The couplet':['sal','Group A','Two rhyming Latin hexameters: many doors out of prison, and a bearer who is proved invincible.'],
 'Prose charms':['man','Group B','The name with a promise in prose, without the verse.'],
-'Joshua’s name':['oth','Group C','Learned texts on the name with which Joshua fought. Prison cannot hold the bearer and nobody beats him.']};
-const FLOW=[['Joshua’s name','A learned name with a promise. Latin, later Italian and English','Munich, Clm 51 (1487) · Halle, 14 B 36 · Paris, italien 1524 (1446)'],'d',['Prose charms','The name on a slip or in a list. Latin and German','Kassel, 4° Ms. med. 10 (1st quarter 15th c.) · Munich, Clm 7021 (c. 1400 or 1st half 15th c.) · Munich, Clm 671 (1429)'],'d',['The couplet','Two rhyming lines, with the end of the name heard as “dabas”, you gave. Latin','Berlin, theol. lat. fol. 311 (15th c.) · Heidelberg, Cpg 229 (1st quarter 16th c.)'],'d',['Garbled copies','By people who did not follow the Latin','Munich, Cgm 399 slip (undated) · Voynich manuscript, f. 116v']];
+'Joshua’s name':['oth','Group C','Learned texts on the name with which Joshua fought. Prison cannot hold the bearer and nobody beats him.'],
+'Other uses of the name':['oth','Group D','The name against another ailment, in a drawing or in a list.']};
 const FORMS=true;
 const ST={page:'Read on an image of the page',text:'Read in an edition or searchable text, not on the page',forum:'Reported on the forum, not checked again'};
 const $=i=>document.getElementById(i);
@@ -131,10 +130,10 @@ function card(r){
  if(p){const part=(f,c)=>p.parts.map(x=>(x.label?`<div class="meta">${esc(x.label)}</div>`:'')+`<div class="read" lang="${c}">${f(x)}</div>`).join('');
   return `<article id="${esc(r.id)}"><div>${head}</div>${cuts(p,src)}<details><summary>${p.parts[0].label=='Excerpt'?'Excerpt and translation':'Full text and translation'}</summary><div class="full">${fig}<div class="tr"><h4>Transcription</h4>${part(x=>x.lines.map(line).join(''),'')}</div><div${r.clip?' class="wide"':''}><h4>English translation</h4>${part(x=>esc(x.translation),'en')}</div><div class="wide">${info}</div></div></details></article>`}
  return `<article id="${esc(r.id)}"${r.clip?' class="has"':''}><div>${head}<p class="read">${rd}</p>${info}</div>${fig}</article>`}
-// Similarity to f. 116v, not descent: line 1 of the couplet, then "multos", a split name and a name in -dabas
+// Similarity to f. 116v, not descent: line 1 of the couplet, then a split name, crosses, "multos" and a name in -dabas
 function score(r){
  const f=r.features.split('; '),n=norm(r.name_form.replace(/[()]/g,'')).trim(),p=P[r.id];
- return (f.includes('couplet line 1')?8:0)+(/\bmultos\b/.test(p?norm(words(p,'multos')):norm(r.reading))?4:0)+(/[ +]/.test(n)?2:0)+(/dabas$/.test(n)?1:0)+(p&&words(p,'carcere')?.5:0)}
+ return (f.includes('couplet line 1')?8:0)+(/\bmultos\b/.test(p?norm(words(p,'multos')):norm(r.reading))?1:0)+(/[ +]/.test(n)?4:0)+(f.includes('crosses')?2:0)+(/dabas$/.test(n)?.5:0)+(p&&words(p,'carcere')?.25:0)}
 function anchor(){
  const src=esc((window.CLIPS||{})[A.clip]||A.clip);
  $('anchor').innerHTML=`<h2>Voynich manuscript, f. 116v</h2>${cuts(A,src)}<details><summary>Whole line</summary><div class="full"><figure><div class="pan"><a href="${esc(A.url)}"><img class="clip" src="${src}" alt="The first full line of f. 116v"></a></div><figcaption>${esc(A.clip_rights)}</figcaption></figure><div class="read">${A.parts[0].lines.map(line).join('')}</div></div></details><p>This is a proposed reading, not a settled one. Parts of the line are faded. The dark letter in <i>car</i> can be read as an <i>a</i> with two storeys. The entries below are compared with it.</p>`}
@@ -143,11 +142,10 @@ function draw(){
  const L=D.filter(r=>(!f||r.group==f)&&(!v||r.features.split('; ').includes(v))&&(!u||r.use.split('; ').includes(u))&&(!c||r.clip)&&q.every(w=>r._s.includes(w)));
  $('n').textContent=L.length==D.length?'':L.length+' of '+D.length+' entries';
  if(!L.length){$('out').innerHTML='<p class="none">Nothing matches. Try fewer words, or press Reset.</p>';return}
- if($('ord').value=='rel'){const S=[...L].sort((a,b)=>b._r-a._r||!!b.clip-!!a.clip||(+a.year_sort||9999)-(+b.year_sort||9999));$('out').innerHTML='<section><h2>Closest to f. 116v</h2><p>The first line of the couplet counts most, then the form <i>multos</i>, a name split in two, a name ending in <i>-dabas</i> and last the word for prison. The order shows similarity, not descent.</p>'+S.map(card).join('')+'</section>'}
+ if($('ord').value=='rel'){const S=[...L].sort((a,b)=>b._r-a._r||!!b.clip-!!a.clip||(+a.year_sort||9999)-(+b.year_sort||9999));$('out').innerHTML='<section><h2>Closest to f. 116v</h2><p>The first line of the couplet counts most, then a name split in two, crosses, the form <i>multos</i>, a name ending in <i>-dabas</i> and last the word for prison. The order shows similarity only.</p>'+S.map(card).join('')+'</section>'}
  else if($('ord').value=='date'){const S=[...L].sort((a,b)=>(+a.year_sort||9999)-(+b.year_sort||9999));$('out').innerHTML='<section><h2>By date</h2><p>Uncertain dates are placed at their estimated year. Entries without a date come last.</p>'+S.map(card).join('')+'</section>'}
  else $('out').innerHTML=Object.keys(INFO).map(k=>{const g=L.filter(r=>r.group==k);if(!g.length)return'';const[i,b,t]=INFO[k];return`<section><div class="br ${i}">${b}</div><h2>${k} (${g.length})</h2><p>${t}</p>${g.map(card).join('')}</section>`}).join('')}
 (async()=>{
- $('fl').outerHTML='<div class="flow">'+FLOW.map(x=>x=='d'?'<i></i>':`<div><b>${x[0]}</b><span>${x[1]}</span><span>Read in: ${x[2]}</span></div>`).join('')+'<p class="cp">One link is certain:</p><div><b>Heidelberg, Cpg 229</b></div><i class="s"></i><div><b>Heidelberg, Cpg 196</b><span>A direct copy, shortly before 1575</span></div>';
  try{const L=window.RELATED||await(await fetch('data/related.json',{cache:'no-cache'})).json();$('rel').innerHTML='<section><h2>Related texts</h2><p>These are not counted as entries. Unless noted, they come from editions and earlier notes and were not read again for this page.</p></section>'+L.map(g=>`<section><h2>${esc(g.title)}</h2>${g.text?`<p>${esc(g.text)}</p>`:''}<ul class="rel">${g.rows.map(([a,b,u])=>`<li><b>${u?`<a href="${esc(u)}">${esc(a)}</a>`:esc(a)}</b><span>${esc(b)}</span></li>`).join('')}</ul></section>`).join('')}catch(e){}
  try{let t=window.CSV_DATA;if(!t){const r=await fetch('data/attestations.csv',{cache:'no-cache'});if(!r.ok)throw 0;t=await r.text()}D=parse(t)}
  catch(e){$('n').textContent='The data file could not be loaded. If you opened this page from your own computer, use the online version or the preview file.';return}
