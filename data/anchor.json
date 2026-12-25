@@ -1,0 +1,50 @@
+{
+ "clip": "clips/voynich.jpg",
+ "clip_rights": "Beinecke Library, Yale University",
+ "url": "https://collections.library.yale.edu/catalog/2002046",
+ "clip_size": [
+  1830,
+  140
+ ],
+ "words": {
+  "name": [
+   [
+    60,
+    22,
+    440,
+    114
+   ]
+  ],
+  "gates": [
+   [
+    566,
+    4,
+    196,
+    72
+   ],
+   [
+    1270,
+    16,
+    240,
+    86
+   ]
+  ],
+  "prison": [
+   [
+    966,
+    24,
+    226,
+    52
+   ]
+  ]
+ },
+ "parts": [
+  {
+   "label": "",
+   "lines": [
+    "+ {name:anchiton oladabas} + {gates:multos} + te + {prison:car[?] cere} + {gates:portas} + n[?] +"
+   ],
+   "translation": "Not translatable as it stands. Compared with the couplet: Anthionadabas, many gates from prison."
+  }
+ ]
+}

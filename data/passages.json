@@ -1,0 +1,179 @@
+{
+ "heidelberg-cpg-229-charm-6": {
+  "clip_size": [
+   910,
+   310
+  ],
+  "words": {
+   "name": [
+    [
+     196,
+     205,
+     270,
+     65
+    ]
+   ],
+   "gates": [
+    [
+     466,
+     196,
+     126,
+     52
+    ],
+    [
+     728,
+     178,
+     138,
+     62
+    ]
+   ],
+   "prison": [
+    [
+     594,
+     178,
+     138,
+     62
+    ]
+   ],
+   "unbeaten": [
+    [
+     458,
+     240,
+     160,
+     46
+    ]
+   ]
+  },
+  "parts": [
+   {
+    "label": "",
+    "lines": [
+     "¶ Vt nu(n)qua(m) Captiuar(is)",
+     "Vt Nunqua(m) captiuar(is) vel in carc(er)e detiner(is)",
+     "habeas in vsu dicendi / et porta tecu(m)",
+     "in Annulo hoc namen[?] Anthionadabas",
+     "[?] {name:Anthionadabas} {gates:multas} {prison:de ca(r)c(er)e} {gates:portas}",
+     "A[?] quo portatur {unbeaten:invictus} esse p(ro)batur"
+    ],
+    "translation": "So that you are never captured. So that you are never captured or held in prison, make a habit of saying, and carry with you in a ring, this name: Anthionadabas. Anthionadabas many gates from prison; the one by whom it is carried is proved unconquered."
+   }
+  ]
+ },
+ "munich-cgm-399-slip": {
+  "clip_size": [
+   1630,
+   930
+  ],
+  "words": {
+   "name": [
+    [
+     20,
+     46,
+     500,
+     92
+    ]
+   ],
+   "gates": [
+    [
+     555,
+     18,
+     241,
+     110
+    ],
+    [
+     1112,
+     50,
+     244,
+     96
+    ]
+   ],
+   "prison": [
+    [
+     828,
+     50,
+     280,
+     82
+    ]
+   ],
+   "unbeaten": [
+    [
+     662,
+     145,
+     288,
+     73
+    ]
+   ]
+  },
+  "parts": [
+   {
+    "label": "",
+    "lines": [
+     "{name:Arionothabas} {gates:multos} {prison:detratere} {gates:portas}",
+     "aquo proattutur {unbeaten:in victus} esse p(ro)batur",
+     "Dißmas et gesmas in medio diurna potestas",
+     "Dißmas damnatt gesmas ad astra leuatur",
+     "Inparibus meritis tria pendent corpora ramis",
+     "Dismas et gesmas in medio diuina potestas",
+     "Dismas saluat(ur) gesmas vero damnificatur",
+     ". D . thetragra(m)maton ."
+    ],
+    "translation": "Arionothabas many [garbled: “from prison”] gates; the one by whom it is [garbled: “carried”] is proved unconquered. Dismas and Gesmas, in the middle the daily [for “divine”] power. Dismas is damned, Gesmas is raised to the stars. With unequal merits three bodies hang on the branches: Dismas and Gesmas, in the middle the divine power. Dismas is saved, but Gesmas is condemned. D. Tetragrammaton."
+   }
+  ]
+ },
+ "munich-clm-7021": {
+  "clip_size": [
+   760,
+   492
+  ],
+  "words": {
+   "name": [
+    [
+     204,
+     424,
+     244,
+     52
+    ]
+   ],
+   "prison": [
+    [
+     145,
+     370,
+     255,
+     58
+    ]
+   ],
+   "unbeaten": [
+    [
+     662,
+     384,
+     46,
+     38
+    ],
+    [
+     36,
+     424,
+     126,
+     56
+    ]
+   ]
+  },
+  "parts": [
+   {
+    "label": "",
+    "lines": [
+     "respicere eu(m) + io[?] vau + victor + Co(n)t(ra)",
+     "inimicos (et) vinc(u)la (et) carceres Mit di",
+     "sem starchen gotes nam(en) gesiget d(er) hei",
+     "lig h(er)re iosue siben chönigen an vnd",
+     "hiezz auch die su(n)nen ze gabaon stäte[?]",
+     "sten vntz er sich rach an seine(n) vein",
+     "den swer den brief bi im hat den",
+     "mag {prison:chain carcar} behab(e)n vn(d) ist {unbeaten:vn[?]}",
+     "{unbeaten:siglozz} + {name:achinnodaba} + Cont(ra) insidias"
+    ],
+    "translation": "[End of the charm before: “… look at him + … + victor +”] Against enemies and chains and prisons. With this strong name of God the holy lord Joshua defeated seven kings, and also told the sun at Gibeon to stand still until he took revenge on his enemies. Whoever has this letter on him, no prison can hold him, and he is [unclear: perhaps “undefeated”] + achinnodaba + [Heading of the next charm: “Against snares”]"
+   }
+  ]
+ }
+}
