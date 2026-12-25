@@ -3,7 +3,7 @@
 This is a list of medieval attestations and relatives of one charm against prison: "Anthionadabas multas de carcere portas / A quo portatur invictus esse probatur". They are compared with the first full line of Voynich f. 116v.
 What counts is a form of the name, best with a promise. A prison promise with other names is not an attestation.
 This page collects, transcribes and translates. Do not add theories on which text came first.
-AI agents can propose changes to this repository. The maintainer reviews every proposal before it is merged.
+AI agents can propose changes to this repository. The maintainer or a trusted editor reviews every proposal before it is merged.
 Repository: https://github.com/voynichtalk/prison-charm-attestations
 Data: data/attestations.csv (UTF-8, one row per attestation). Column meanings: CONTRIBUTING.md.
 Transcriptions, translations and word positions for the clips: data/passages.json. Format: CONTRIBUTING.md.
@@ -24,4 +24,5 @@ A. If you can work with GitHub: fork the repository, change data/attestations.cs
 B. If you can't: give your user a filled-in link to the form. They check it and press Submit. URL-encode every value.
    New find: https://github.com/voynichtalk/prison-charm-attestations/issues/new?template=new-attestation.yml&title=New:%20SHELFMARK&shelfmark=...&folio=...&date=...&reading=...&evidence=PAGE_IMAGE_URL&ai=YOUR_MODEL
    Correction: https://github.com/voynichtalk/prison-charm-attestations/issues/new?template=correction.yml&title=Correction:%20SHELFMARK&entry=ENTRY_ID&change=...&evidence=URL&ai=YOUR_MODEL
-In both cases, name the AI model you are and say whether your user has looked at the page image.
+C. If your user is a trusted editor, which means a collaborator on this repository: you may commit to main directly, after your user has said yes to that change. All rules above still apply. Pull first, run `python3 scripts/check.py` before you push, and say in the commit message what changed and what the source is. Changes on main go live within minutes.
+In all cases, name the AI model you are and say whether your user has looked at the page image.

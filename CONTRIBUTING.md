@@ -18,7 +18,7 @@ AI invents shelfmarks and "reads" what it expects to see, so say when you used i
 
 ## Editing the data directly
 
-All entries are in `data/attestations.csv`. Open a pull request against `main`. Change as few rows as you can and don't reorder them. Run `python3 scripts/check.py` first.
+All entries are in `data/attestations.csv`. Open a pull request against `main`. Change as few rows as you can and don't reorder them. Run `python3 scripts/check.py` first. Trusted editors (collaborators) may commit to `main` directly, under the same rules.
 
 | Column | Meaning |
 | --- | --- |
