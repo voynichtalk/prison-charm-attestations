@@ -718,5 +718,39 @@
     "translation": "A list of divine names, not translated."
    }
   ]
+ },
+ "kassel-4-ms-astron-3-f4r": {
+  "clip_size": [
+   895,
+   130
+  ],
+  "words": {
+   "name": [
+    [
+     760,
+     34,
+     114,
+     30
+    ],
+    [
+     12,
+     62,
+     93,
+     32
+    ]
+   ]
+  },
+  "parts": [
+   {
+    "label": "",
+    "lines": [
+     "mestor(um) . p(ate)r orphanor(um) . mis(er)icors verte te ad me . mytha",
+     "teron . arbiteral . rex regens ignes . vince(n)s bella . {name:Atyono}",
+     "{name:+dabyr} . mis(er)ere m(ihi) . Sit vict(us) malign(us) . et totu(m) suu(m) robur",
+     "i(n) voce tui no(m)i(n)is . et michi victoria(m) mitte delendi suu(m) posse ."
+    ],
+    "translation": "… of the sorrowful, father of orphans, merciful one, turn to me. Mythateron, Arbiteral, king who rules the fires, conquering wars, Atyonodabyr, have mercy on me. Let the evil one be defeated, and all his strength, at the sound of your name; and send me victory to destroy his power."
+   }
+  ]
  }
 }
