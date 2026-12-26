@@ -48,6 +48,7 @@ figure{margin:0;min-width:0}figcaption{font-size:12.5px;color:var(--mut);margin-
 summary{cursor:pointer;padding:10px 0;width:fit-content;font-size:15px;text-decoration:underline;text-decoration-color:var(--mut);text-underline-offset:3px}
 .full{display:grid;gap:18px 32px;padding-top:6px}.full>*{min-width:0}.full .clip{max-height:none}.wide{grid-column:1/-1}
 @media(min-width:820px){.full{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.approx{font-size:.65em;font-weight:400;color:var(--mut)}
 h4{font-size:15px;margin:0 0 4px}.full .read{margin:0 0 12px;max-width:68ch}.ln{padding-left:1.2em;text-indent:-1.2em}
 .w{color:var(--c)}
 .rel{list-style:none;margin:10px 0 0;padding:0}.rel li{border-top:1px solid var(--line);padding:10px 0;max-width:80ch}.rel b{font-weight:600}.rel span{display:block;color:var(--mut);font-size:15px}footer{margin-top:60px;padding-bottom:50px;border-top:1px solid var(--line);padding-top:22px;font-size:15px}footer p{max-width:68ch}
@@ -151,7 +152,7 @@ function draw(){
  const L=D.filter(r=>(!f||r.group==f)&&(!v||r.features.split('; ').includes(v))&&(!u||r.use.split('; ').includes(u))&&(!c||r.clip)&&q.every(w=>r._s.includes(w)));
  $('n').textContent=L.length==D.length?'':L.length+' of '+D.length+' entries';
  if(!L.length){$('out').innerHTML='<p class="none">Nothing matches. Try fewer words, or press Reset.</p>';return}
- if($('ord').value=='rel'){const S=[...L].sort((a,b)=>b._r-a._r||!!b.clip-!!a.clip||(+a.year_sort||9999)-(+b.year_sort||9999));$('out').innerHTML='<section><h2>Closest to f. 116v</h2><p>The first line of the couplet counts most, then a name split in two, crosses, the form <i>multos</i>, a name ending in <i>-dabas</i> and last the word for prison. The order shows similarity only.</p>'+S.map(card).join('')+'</section>'}
+ if($('ord').value=='rel'){const S=[...L].sort((a,b)=>b._r-a._r||!!b.clip-!!a.clip||(+a.year_sort||9999)-(+b.year_sort||9999));$('out').innerHTML='<section><h2>Closest to f. 116v <span class="approx">(approximate order)</span></h2>'+S.map(card).join('')+'</section>'}
  else if($('ord').value=='date'){const S=[...L].sort((a,b)=>(+a.year_sort||9999)-(+b.year_sort||9999));$('out').innerHTML='<section><h2>By date</h2><p>Uncertain dates are placed at their estimated year. Entries without a date come last.</p>'+S.map(card).join('')+'</section>'}
  else $('out').innerHTML=Object.keys(INFO).map(k=>{const g=L.filter(r=>r.group==k);if(!g.length)return'';const[i,b,t]=INFO[k];return`<section><div class="br ${i}">${b}</div><h2>${k} (${g.length})</h2><p>${t}</p>${g.map(card).join('')}</section>`}).join('')}
 (async()=>{
@@ -161,8 +162,7 @@ function draw(){
  try{P=window.PASSAGES||await(await fetch('data/passages.json',{cache:'no-cache'})).json()}catch(e){P={}}
  try{A=window.ANCHOR||await(await fetch('data/anchor.json',{cache:'no-cache'})).json();anchor()}catch(e){$('anchor').hidden=true}
  D.forEach(r=>{const p=P[r.id];r._r=score(r);r._s=norm(Object.values(r).join(' ')+(p?' '+p.parts.map(x=>x.lines.map(l=>plain(l).replace(/[()+]|\[\?\]/g,'')).join(' ')+' '+x.translation).join(' '):''))});
- const N={};D.forEach(r=>N[r.language]=(N[r.language]||0)+1);
- $('tot').innerHTML='<strong>'+D.length+' entries:</strong> '+Object.entries(N).sort((a,b)=>b[1]-a[1]||(a[0]<b[0]?-1:1)).map(([k,n])=>esc(k)+' '+n).join(' · ');
+ $('tot').textContent=D.length+' entries';
  for(const k of Object.keys(INFO))$('fam').add(new Option(k,k));
  for(const[i,c]of[['feat','features'],['use','use']])for(const k of [...new Set(D.flatMap(r=>r[c].split('; ')))].filter(Boolean).sort())$(i).add(new Option(k,k));
  $('rp').href=REPO;
