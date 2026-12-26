@@ -40,25 +40,26 @@ All entries are in `data/attestations.csv`. Open a pull request against `main`. 
 | `clip`, `clip_rights` | The image of the passage, and the library with its terms as far as known |
 | `found_by`, `notes` | How the entry was found (a name, a thread or a type of search), and remarks. If AI found, transcribed or checked it, name the model |
 
-## Transcriptions, translations and word cut-outs
+## Transcriptions, translations and marked words
 
-An entry can have a passage in `data/passages.json`, stored under its `id`: transcription, translation and key words. If the entry has a clip, the page builds the small word cut-outs from it, so there are no separate image files. If there is no clip, leave out `clip_size` and `words`; the page then shows the key words as text. Use the label `Excerpt` if only a part of the passage could be read.
+An entry can have a passage in `data/passages.json`, stored under its `id`: transcription, translation and key words. If the entry has a clip, the page shows the relevant lines of it uncut, with the key words and crosses marked. If there is no clip, leave out `clip_size`, `words` and `show`; the page then shows the key words as text. Use the label `Excerpt` if only a part of the passage could be read.
 
 | Field | Meaning |
 | --- | --- |
 | `clip_size` | Width and height of the clip in pixels |
-| `words` | Where each key word stands in the clip: `[left, top, width, height]` in pixels, one box for each marked word |
+| `words` | Where each key word stands in the clip: `[left, top, width, height]` in pixels, one box for each marked word. `cross` holds one box for each cross, in the order of the text |
+| `show` | The pieces of the clip shown first: each has a `box` (`[left, top, width, height]`) and the `lines` in it, counted from 0 over all parts |
 | `parts` | One part for each piece of the clip, each with a `label` (such as the folio, or empty), `lines` and a `translation` |
 
 - **Lines:** everything visible in the clip, letter by letter, one item per line of the manuscript. Expand abbreviations in round brackets and put [?] after a doubtful letter. Long s is written as s. A small e above a vowel is written ä, ö or ü, a small o above u as ů.
 - **Lines cut through** at the edge of a clip are left out.
-- **Key words:** mark only words that match the Voynich line: `{name:…}` for the name, `{multos:…}`, `{carcere:…}` for *te car cere* (*de carcere*, *carcer*, *carcar*) and `{portas:…}`. The page shows the cut-outs in the order of the text. If a word occurs twice, mark the one in the couplet or in the promise.
-- **Crosses:** copy every cross on the page as `+`, and add `crosses` to `features`.
+- **Key words:** mark only words that match the Voynich line: `{name:…}` for the name, `{multos:…}`, `{carcere:…}` for *te car cere* (*de carcere*, *carcer*, *carcar*) and `{portas:…}`. If a word occurs twice, mark the one in the couplet or in the promise.
+- **Crosses:** copy every cross on the page as `+`, give each one a box under `cross`, and add `crosses` to `features` if they stand in the charm itself. Write `[+]` for a cross that is known to be on the page but lies outside the picture; it gets no box.
 - **The second line of the couplet** has no match in the Voynich line. Record it in `features`, not as a key word.
 - **A word over two lines:** mark both pieces and give each its own box. Start the second piece with `+`: `{name:Antio}` and `{name:+nadabas}`.
 - **Missing words:** leave the category out. Never fill it from another copy.
 - **Translation:** English, close to the wording, for everything in the lines.
-- If you cut a clip again, change `clip_size` and the boxes too. Look at every cut-out on the page before you propose it.
+- If you cut a clip again, change `clip_size` and the boxes too. Look at every marked word on the page before you propose it.
 
 ## Other data files
 

@@ -51,6 +51,19 @@
     ],
     "translation": "So that you may never be captured. So that you may never be captured or held in prison, make a habit of saying, and carry with you in a ring, this name: Anthionadabas. The name [?] Anthionadabas [opens?] many doors of prison, and the one by whom it is carried is proved invincible."
    }
+  ],
+  "show": [
+   {
+    "box": [
+     130,
+     160,
+     760,
+     115
+    ],
+    "lines": [
+     4
+    ]
+   }
   ]
  },
  "munich-cgm-399-slip": {
@@ -107,6 +120,19 @@
     ],
     "translation": "Arionothabas many [garbled: “from prison”] doors; the one by whom it is [garbled: “carried”] is proved invincible. Dismas and Gesmas, in the middle the daily [for “divine”] power. Dismas is damned, Gesmas is raised to the stars. With unequal merits three bodies hang on the branches: Dismas and Gesmas, in the middle the divine power. Dismas is saved, but Gesmas is condemned. D. Tetragrammaton."
    }
+  ],
+  "show": [
+   {
+    "box": [
+     10,
+     14,
+     1366,
+     142
+    ],
+    "lines": [
+     0
+    ]
+   }
   ]
  },
  "munich-clm-7021": {
@@ -130,6 +156,38 @@
      134,
      54
     ]
+   ],
+   "cross": [
+    [
+     268,
+     10,
+     34,
+     40
+    ],
+    [
+     498,
+     14,
+     32,
+     34
+    ],
+    [
+     620,
+     14,
+     38,
+     38
+    ],
+    [
+     168,
+     434,
+     32,
+     40
+    ],
+    [
+     456,
+     434,
+     40,
+     40
+    ]
    ]
   },
   "parts": [
@@ -147,6 +205,20 @@
      "siglozz + {name:achinnodaba} + Cont(ra) insidias"
     ],
     "translation": "[End of the charm before: “… look at him + … + victor +”] Against enemies and chains and prisons. With this strong name of God the holy lord Joshua defeated seven kings, and also told the sun at Gibeon to stand still until he took revenge on his enemies. Whoever has this letter on him, no prison can hold him, and he is [unclear: perhaps “undefeated”] + achinnodaba + [Heading of the next charm: “Against snares”]"
+   }
+  ],
+  "show": [
+   {
+    "box": [
+     20,
+     366,
+     700,
+     118
+    ],
+    "lines": [
+     7,
+     8
+    ]
    }
   ]
  },
@@ -201,6 +273,19 @@
     ],
     "translation": "So that you are never captured. So that you are never captured or held in prison, make a habit of saying, and carry with you in a ring, this name: Anthionadabas. And Anthionababas many doors out of prison; the one by whom it is carried is proved invincible."
    }
+  ],
+  "show": [
+   {
+    "box": [
+     20,
+     160,
+     850,
+     84
+    ],
+    "lines": [
+     3
+    ]
+   }
   ]
  },
  "heidelberg-cpg-229-charm-8": {
@@ -222,6 +307,68 @@
      166,
      44
     ]
+   ],
+   "cross": [
+    [
+     262,
+     256,
+     52,
+     42
+    ],
+    [
+     438,
+     250,
+     54,
+     48
+    ],
+    [
+     608,
+     246,
+     46,
+     42
+    ],
+    [
+     772,
+     242,
+     56,
+     42
+    ],
+    [
+     300,
+     296,
+     54,
+     46
+    ],
+    [
+     628,
+     290,
+     40,
+     48
+    ],
+    [
+     64,
+     340,
+     62,
+     44
+    ],
+    [
+     420,
+     340,
+     58,
+     44
+    ],
+    [
+     632,
+     338,
+     42,
+     40
+    ],
+    [
+     252,
+     378,
+     50,
+     44
+    ]
    ]
   },
   "parts": [
@@ -239,6 +386,20 @@
      "{name:+nadabas} + Vt lassus non fias"
     ],
     "translation": "On captivity, very good. If anyone swallows these names before the judge, he can be neither condemned in court nor beheaded nor hanged; and if he is hanged, he will live ten days on the gallows. These are the names: + Alga + Algar + Algar + Algarisma + Algarismaris + Alga + tetragramathon + Adonay + Antionadabas + so that you do not become weary."
+   }
+  ],
+  "show": [
+   {
+    "box": [
+     40,
+     326,
+     800,
+     106
+    ],
+    "lines": [
+     7,
+     8
+    ]
    }
   ]
  },
@@ -258,16 +419,108 @@
    ],
    "name": [
     [
-     388,
-     866,
-     488,
-     110
+     398,
+     872,
+     466,
+     100
     ],
     [
-     942,
+     954,
+     872,
+     170,
+     74
+    ]
+   ],
+   "cross": [
+    [
+     74,
+     34,
+     88,
+     74
+    ],
+    [
+     450,
+     30,
+     92,
+     76
+    ],
+    [
+     966,
+     34,
+     98,
+     74
+    ],
+    [
+     1400,
+     258,
+     96,
+     78
+    ],
+    [
+     232,
+     370,
+     98,
+     78
+    ],
+    [
+     642,
+     356,
+     94,
+     74
+    ],
+    [
+     1090,
+     356,
+     96,
+     66
+    ],
+    [
+     1346,
+     424,
+     102,
+     70
+    ],
+    [
+     278,
+     542,
+     86,
+     66
+    ],
+    [
+     686,
+     528,
+     80,
+     66
+    ],
+    [
+     1046,
+     524,
+     70,
+     60
+    ],
+    [
+     300,
+     896,
+     92,
+     72
+    ],
+    [
      866,
-     194,
-     84
+     878,
+     84,
+     70
+    ],
+    [
+     1130,
+     880,
+     84,
+     64
+    ],
+    [
+     684,
+     1080,
+     68,
+     60
     ]
    ]
   },
@@ -290,6 +543,20 @@
      "(et) leticiam addit + Gedeon"
     ],
     "translation": "+ Aurea + Oxasichen [?] + and other names of God engraved in a silver ring with a jasper, and under the jasper a little of the root [?]; if an epileptic tastes of it, he will be freed from the falling sickness. + Debalgut + Guttam + Malachim + If anyone always carries these names with him in battle, he will always be unconquered. + Anaphetes + acphet + ephaten + There is also an ineffable name of God, by which Joshua defeated seven kings and made the sun stand still. If anyone wears it on him, he will remain unconquered and prison will not be able to hold him. + Anchionada + basa + But if anyone wears that name on him, it drives anger away from him and adds joy. + Gedeon"
+   }
+  ],
+  "show": [
+   {
+    "box": [
+     20,
+     772,
+     1690,
+     210
+    ],
+    "lines": [
+     9,
+     10
+    ]
    }
   ]
  },
@@ -352,6 +619,22 @@
     ],
     "translation": "The name with which Joshua fought. This is the name with which Joshua made the sun stand in its place, against its own nature, when he defeated the Gibeonites and [?]2 kings. And this is a great, powerful, terrible and fearful name: bathanodobalyzlior, and otherwise bathycoiodohalizhat. And this gives vengeance on enemies. And whoever carries it with him, prison will not be able to hold him, nor can he be overcome by anyone in war. [Heading of the next entry: “The name that the Creator …”]"
    }
+  ],
+  "show": [
+   {
+    "box": [
+     20,
+     262,
+     720,
+     214
+    ],
+    "lines": [
+     5,
+     6,
+     7,
+     8
+    ]
+   }
   ]
  },
  "kassel-4-ms-med-10": {
@@ -362,16 +645,16 @@
   "words": {
    "name": [
     [
-     690,
-     48,
-     138,
-     60
+     698,
+     50,
+     124,
+     58
     ],
     [
-     846,
-     46,
-     152,
-     52
+     858,
+     48,
+     138,
+     54
     ]
    ],
    "carcere": [
@@ -379,6 +662,26 @@
      506,
      86,
      108,
+     40
+    ]
+   ],
+   "cross": [
+    [
+     662,
+     58,
+     34,
+     40
+    ],
+    [
+     824,
+     58,
+     30,
+     42
+    ],
+    [
+     998,
+     60,
+     26,
      40
     ]
    ]
@@ -393,6 +696,20 @@
     ],
     "translation": "If anyone [in red: “note: try it faithfully”] carries these names with him, he will remain unconquered + Archia + nadabas + also he cannot be held in prison."
    }
+  ],
+  "show": [
+   {
+    "box": [
+     0,
+     48,
+     1040,
+     82
+    ],
+    "lines": [
+     1,
+     2
+    ]
+   }
   ]
  },
  "berlin-theol-lat-fol-311": {
@@ -405,15 +722,15 @@
     [
      98,
      4,
-     682,
+     652,
      136
     ]
    ],
    "multos": [
     [
-     806,
+     870,
      4,
-     234,
+     168,
      104
     ]
    ],
@@ -432,16 +749,61 @@
      130,
      86
     ]
+   ],
+   "cross": [
+    [
+     0,
+     36,
+     72,
+     58
+    ],
+    [
+     754,
+     14,
+     112,
+     152
+    ],
+    [
+     0,
+     152,
+     56,
+     72
+    ],
+    [
+     676,
+     146,
+     84,
+     80
+    ],
+    [
+     1412,
+     156,
+     50,
+     86
+    ]
    ]
   },
   "parts": [
    {
     "label": "",
     "lines": [
-     "+ {name:Anthiona dabas} + {multos:multas} {carcere:de carc(er)[…]} {portas:portas} +",
+     "+ {name:Anthiona dabas} + {multos:multas} {carcere:de carc(er)[…]} {portas:portas} [+]",
      "+ A quo portat(ur) + e(n)uict(us) esse p(ro)bat(ur) +"
     ],
     "translation": "Anthiona, you gave many doors (out of the prison); the one by whom this is carried is proved invincible."
+   }
+  ],
+  "show": [
+   {
+    "box": [
+     0,
+     0,
+     1475,
+     170
+    ],
+    "lines": [
+     0
+    ]
    }
   ]
  },
@@ -483,6 +845,20 @@
      "cu(m) reuerentia . Aliud nomen"
     ],
     "translation": "[End of the entry before: “… honourably all his life”] On another name. This is one other most holy name of the Creator, with which Joshua made the sun stand in its place, against its nature, when he defeated the Gibeonites and 22 kings in battle. For this name is holy, terrible and fearful, and is of great power. And it is hachyonotabalzhar. And whoever carries it written, if he is captured, prison will not be able to keep him, nor will he be defeated in battle by anyone; and it will give him vengeance on his enemies. And God will be his help, if he keeps it chastely and purely and with reverence. [Heading: “Another name”]"
+   }
+  ],
+  "show": [
+   {
+    "box": [
+     10,
+     126,
+     860,
+     80
+    ],
+    "lines": [
+     4,
+     5
+    ]
    }
   ]
  },
@@ -573,6 +949,14 @@
      128,
      44
     ]
+   ],
+   "cross": [
+    [
+     134,
+     636,
+     40,
+     34
+    ]
    ]
   },
   "parts": [
@@ -602,6 +986,49 @@
      "{name:+coredo belezliar} . 19"
     ],
     "translation": "Elsewhere it is given as Bachionada dahozbar, or Bachiozo dabalihac, or else Bachionode Lalizliar, 19, and otherwise Bachicoredo belezliar, 19."
+   }
+  ],
+  "show": [
+   {
+    "box": [
+     120,
+     160,
+     770,
+     290
+    ],
+    "lines": [
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
+   },
+   {
+    "box": [
+     120,
+     490,
+     770,
+     110
+    ],
+    "lines": [
+     9,
+     10
+    ]
+   },
+   {
+    "box": [
+     120,
+     622,
+     770,
+     230
+    ],
+    "lines": [
+     11,
+     12,
+     13,
+     14
+    ]
    }
   ]
  },
@@ -635,6 +1062,19 @@
     ],
     "translation": "Celion. This is a certain name that God is said to have given to Moses on Mount Sinai, and he commanded him to call on God by this name in every need, and so he would be overcome by no danger. Albabona: this name God is said to have given to Joshua, who was besieged by the kings. So anyone carrying this name with him and remembering it [?] in battle will be without danger, with the help of God."
    }
+  ],
+  "show": [
+   {
+    "box": [
+     20,
+     262,
+     1030,
+     66
+    ],
+    "lines": [
+     4
+    ]
+   }
   ]
  },
  "munich-clm-671-f42v": {
@@ -645,10 +1085,18 @@
   "words": {
    "name": [
     [
-     705,
+     718,
      22,
-     655,
+     642,
      122
+    ]
+   ],
+   "cross": [
+    [
+     620,
+     40,
+     94,
+     82
     ]
    ]
   },
@@ -663,6 +1111,19 @@
      "te(r) salutac(i)o(n)e(m) angelica(m)"
     ],
     "translation": "Or write + achiona dabat on paper like this, and pierce it with a knife, and have the patient carry the slip to a crucifix and pray there, without speaking on the way: three times the Our Father and three times the Hail Mary."
+   }
+  ],
+  "show": [
+   {
+    "box": [
+     60,
+     14,
+     1680,
+     134
+    ],
+    "lines": [
+     0
+    ]
    }
   ]
  },
@@ -679,6 +1140,14 @@
      690,
      166
     ]
+   ],
+   "cross": [
+    [
+     954,
+     210,
+     78,
+     62
+    ]
    ]
   },
   "parts": [
@@ -688,6 +1157,19 @@
      "[…] {name:Anthyonodabas} + […]"
     ],
     "translation": "A name in the outer ring of the drawing. Among the words inside the circle are “Agnus dei”, lamb of God, and “filius”, son. The rest of the ring is not transcribed yet."
+   }
+  ],
+  "show": [
+   {
+    "box": [
+     150,
+     70,
+     920,
+     215
+    ],
+    "lines": [
+     0
+    ]
    }
   ]
  },
@@ -716,6 +1198,19 @@
      "onoytheon . nomyx . oristyon . sanathyel . vabalganarytyn . laua"
     ],
     "translation": "A list of divine names, not translated."
+   }
+  ],
+  "show": [
+   {
+    "box": [
+     0,
+     62,
+     925,
+     48
+    ],
+    "lines": [
+     2
+    ]
    }
   ]
  },
@@ -750,6 +1245,106 @@
      "i(n) voce tui no(m)i(n)is . et michi victoria(m) mitte delendi suu(m) posse ."
     ],
     "translation": "… of the sorrowful, father of orphans, merciful one, turn to me. Mythateron, Arbiteral, king who rules the fires, conquering wars, Atyonodabyr, have mercy on me. Let the evil one be defeated, and all his strength, at the sound of your name; and send me victory to destroy his power."
+   }
+  ],
+  "show": [
+   {
+    "box": [
+     0,
+     28,
+     895,
+     72
+    ],
+    "lines": [
+     1,
+     2
+    ]
+   }
+  ]
+ },
+ "heidelberg-cpg-213": {
+  "clip_size": [
+   825,
+   280
+  ],
+  "words": {
+   "name": [
+    [
+     96,
+     30,
+     94,
+     48
+    ],
+    [
+     208,
+     32,
+     66,
+     48
+    ]
+   ],
+   "carcere": [
+    [
+     334,
+     68,
+     78,
+     34
+    ]
+   ],
+   "cross": [
+    [
+     628,
+     136,
+     28,
+     28
+    ],
+    [
+     718,
+     136,
+     34,
+     28
+    ],
+    [
+     8,
+     176,
+     26,
+     30
+    ],
+    [
+     92,
+     176,
+     32,
+     32
+    ]
+   ]
+  },
+  "parts": [
+   {
+    "label": "",
+    "lines": [
+     "et no(n) exibit sanguis ¶ C(ontr)a vinc(u)la Mit diesen tzweien namen vns(er)s",
+     "herren . {name:Achyono} . {name:Dalp}[?] . angesigete Josue siben kvnegen Wer sie",
+     "bei yme hat den mak kein {carcere:kerker} oder bant Wer dise drei name(n)",
+     "vnsers herren ergrebet an ein vingerlein vnd daz treit an dem",
+     "mitteln vinge(r) vz dem kvmet nym(m)er kein blvt + aura[?] + oye",
+     "+ nothe[?] + C(ontr)a ira(m) Wer den namen zcelion bei yme treit der v(er)tribet",
+     "tzorn vnd machet fru(n)tschafft den tzeigite vnser herre moysi vff",
+     "dem berge synai ¶ Ad amore(m) inimicoru(m) So ist ein nam hie des"
+    ],
+    "translation": "[End of the charm before: “and the blood will not come out”] Against chains. With these two names of our Lord, Achyono, Dalp [?], Joshua defeated seven kings. Whoever has them with him, no prison or chain can [hold him]. Whoever engraves these three names of our Lord on a ring and wears it on the middle finger, no blood will ever come out of him: + aura + oye + nothe [?] + Against anger. Whoever carries the name zcelion with him drives away anger and makes friendship. Our Lord showed it to Moses on Mount Sinai. [Heading of the next charm: “For the love of enemies”] There is a name here of the …"
+   }
+  ],
+  "show": [
+   {
+    "box": [
+     0,
+     22,
+     825,
+     90
+    ],
+    "lines": [
+     1,
+     2
+    ]
    }
   ]
  }

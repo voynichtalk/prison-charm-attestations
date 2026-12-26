@@ -44,6 +44,50 @@
     226,
     52
    ]
+  ],
+  "cross": [
+   [
+    2,
+    82,
+    50,
+    56
+   ],
+   [
+    518,
+    38,
+    56,
+    46
+   ],
+   [
+    790,
+    34,
+    52,
+    34
+   ],
+   [
+    916,
+    38,
+    46,
+    38
+   ],
+   [
+    1200,
+    34,
+    56,
+    44
+   ],
+   [
+    1538,
+    28,
+    62,
+    44
+   ],
+   [
+    1684,
+    54,
+    72,
+    40
+   ]
   ]
  },
  "parts": [
@@ -53,6 +97,19 @@
     "+ {name:anchiton oladabas} + {multos:multos} + {carcere:te} + {carcere:car cere} + {portas:portas} + n[?] +"
    ],
    "translation": "Not translatable as it stands. Compared with the couplet: “Anthiona, you gave many doors out of prison.”"
+  }
+ ],
+ "show": [
+  {
+   "box": [
+    0,
+    0,
+    1770,
+    140
+   ],
+   "lines": [
+    0
+   ]
   }
  ]
 }

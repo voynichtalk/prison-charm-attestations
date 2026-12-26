@@ -51,7 +51,7 @@ def check(path=ROOT / "data/attestations.csv"):
                 if not re.fullmatch(r"clips/[a-z0-9-]+\.jpg", r["clip"]) or not (ROOT / r["clip"]).is_file(): bad("clip file not found")
                 if not r["clip_rights"]: bad("a clip needs clip_rights")
     return errors
-CATS = ("name", "multos", "carcere", "portas")
+CATS = ("name", "multos", "carcere", "portas", "cross")
 def jpeg_size(path):
     b, i = path.read_bytes(), 2
     while i < len(b) - 9:
@@ -71,7 +71,7 @@ def check_passages(path=ROOT / "data/passages.json", csv_path=ROOT / "data/attes
         if id_ not in clips: bad("there is no entry with this id"); continue
         try:
             clip = clips[id_]
-            want = {"clip_size", "words", "parts"} if clip else {"parts"}
+            want = {"clip_size", "words", "parts", "show"} if clip else {"parts"}
             if set(p) != want: bad("expected " + ", ".join(sorted(want)) + (" (the entry has a clip)" if clip else " (the entry has no clip)")); continue
             if clip and (ROOT / clip).is_file() and jpeg_size(ROOT / clip) != p["clip_size"]:
                 bad("clip_size does not match the clip; if the clip was cut again, the word boxes must change too")
@@ -82,13 +82,21 @@ def check_passages(path=ROOT / "data/passages.json", csv_path=ROOT / "data/attes
                 for line in part["lines"]:
                     for cat, word in re.findall(r"\{(\w+):([^{}]+)\}", line):
                         found[cat] = found.get(cat, 0) + 1
+                    n = re.sub(r"\{[^{}]*\}|\[\+\]", "", line).count("+")
+                    if n: found["cross"] = found.get("cross", 0) + n
                     if re.search(r"[{}]", re.sub(r"\{(\w+):([^{}]+)\}", "", line)): bad(f"unclosed or empty marking in: {line}")
-            if not found: bad("no key word is marked")
+            if not set(found) - {"cross"}: bad("no key word is marked")
             for cat in sorted(set(found) | set(p.get("words", {}))):
                 if cat not in CATS: bad(f"unknown category '{cat}', expected one of: {', '.join(CATS)}")
                 if clip and found.get(cat, 0) != len(p["words"].get(cat, [])): bad(f"'{cat}' is marked {found.get(cat, 0)} times in the transcription but has {len(p['words'].get(cat, []))} boxes")
             if not clip: continue
             W, H = p["clip_size"]
+            total = sum(len(x["lines"]) for x in p["parts"])
+            if not p["show"]: bad("show is empty")
+            for o in p["show"]:
+                x, y, w, h = o["box"]
+                if min(x, y) < 0 or min(w, h) <= 0 or x + w > W or y + h > H: bad("a 'show' box falls outside the clip")
+                if not o["lines"] or not all(0 <= i < total for i in o["lines"]): bad("'show' names a line that does not exist")
             for cat, boxes in p["words"].items():
                 for x, y, w, h in boxes:
                     if min(x, y) < 0 or min(w, h) <= 0 or x + w > W or y + h > H: bad(f"a '{cat}' box falls outside the clip")
