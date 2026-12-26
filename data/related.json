@@ -101,9 +101,65 @@
     "https://www.esotericarchives.com/solomon/VSG334_transcription.pdf#page=41"
    ],
    [
+    "Heidelberg, Cpg 229, f. 99r (Regensburg, 1st quarter 16th c.)",
+    "In the same book as the couplet on f. 79v. Four names (perhaps Conuctus, noscitus, Oxfanus, sebanus) on a slip that the prisoner swallows; he is freed the same night. Read by Claude on the page image",
+    "https://digi.ub.uni-heidelberg.de/diglit/cpg229/0205"
+   ],
+   [
+    "Heidelberg, Cpg 678, f. 31r (northern Upper Rhine, last quarter 15th c.)",
+    "“+ nepta(m)[?] + agal + Erigerali[?] +” on a slip, laid on the prisoner’s bonds so that they burst. Read by Claude on the page image",
+    "https://digi.ub.uni-heidelberg.de/diglit/cpg678/0067"
+   ],
+   [
+    "Marburg, Ms. 12, ff. 160r–v (Zürich, 1442)",
+    "The vow to St Peter with a prayer for a prisoner in chains, without a magic name. The same vow stands beside the couplet in Cpg 229, f. 79v. Read by Claude on the page image",
+    "https://iiif.uni-marburg.de/iiif/2/https:____archiv.ub.uni-marburg.de__eb__2022__0002__tif__neu_00320.tif/full/1800,/0/default.jpg"
+   ],
+   [
+    "Darmstadt, Hs 1999, f. 220v (c. 1480, German)",
+    "The same vow to St Peter in German. Read by Claude on the page image",
+    "https://tudigit.ulb.tu-darmstadt.de/show/Hs-1999/0223"
+   ],
+   [
+    "Cambridge, University Library, Ii.3.17, f. 37v",
+    "A prayer to St Ferreolus with a vow of pilgrimage, “so that a man in prison is freed at once”. Read by Claude on the page image",
+    "https://cudl.lib.cam.ac.uk/view/MS-II-00003-00017/84"
+   ],
+   [
+    "Heidelberg, Cpg 682, ff. 83r–v (c. 1500) and 56r–v (2nd quarter 16th c.)",
+    "A charm to open a lock without a key, with the psalm verse “Atollite portas principes vestras”. It has “portas”, but no name and no prison. Read by Claude on the page image",
+    "https://digi.ub.uni-heidelberg.de/diglit/cpg682/0167"
+   ],
+   [
     "Marbod’s book of stones",
     "The sapphire loosens bonds and opens prisons",
     ""
+   ]
+  ]
+ },
+ {
+  "title": "Still to be seen on the page",
+  "text": "Known from catalogues, with no readable image so far. If you can look at one of them, please post it in the forum thread.",
+  "rows": [
+   [
+    "Munich, Cgm 4542, f. 49v (Augsburg area, last quarter 15th c.)",
+    "The name Adam called on in hell, “sephe menphaten”; who carries it “wirt nit überwunden” (will not be overcome). In Paris, latin 7349, Adam’s name follows directly after Joshua’s. The catalogue doesn’t mention Joshua’s name here. No image online found",
+    ""
+   ],
+   [
+    "Munich, Cgm 5931, f. 67v (early 16th c.)",
+    "Words on a slip for someone who lies in prison, with “Sta sangwis in me”. No image online found",
+    ""
+   ],
+   [
+    "Munich, Clm 4523, inside front cover (14th c.)",
+    "A worn folded amulet with names, to be carried devoutly. Most of it can’t be read on the black-and-white image; prison is not mentioned in the parts that can",
+    "https://www.digitale-sammlungen.de/en/view/bsb00112049?page=2"
+   ],
+   [
+    "Leipzig, Cod. mag. 98 (before 1710)",
+    "“Magia captivorum”, a booklet of four leaves with recipes to free prisoners. The library’s website could not be reached in Dec 2026",
+    "https://digital.ub.uni-leipzig.de/object/viewid/0000056284"
    ]
   ]
  },
@@ -130,6 +186,26 @@
     "CoMMA corpus: 32,763 machine-read manuscripts, mostly from French libraries",
     "Near-match search by Claude, Dec 2026: no copy of the couplet, and one new text with Joshua’s name (Paris, latin 7349). Late cursive hands are read badly, and few books come from the German-speaking area",
     "https://huggingface.co/datasets/comma-project/comma-jsonl"
+   ],
+   [
+    "Hans Walther, Initia carminum (1969)",
+    "The index of medieval Latin verse openings. Searched by Claude in the scanned text, Dec 2026: the couplet is not listed. The later supplements were not searched",
+    "https://archive.org/details/bwb_Y0-BSA-109"
+   ],
+   [
+    "Heidelberg, German manuscripts (Cpg 1–181 and 671–848)",
+    "Catalogue descriptions searched by Claude, Dec 2026, not the pages themselves: no -dabas name. Descriptions often leave out the words of a charm",
+    ""
+   ],
+   [
+    "Rings, amulets and inscriptions",
+    "Victoria and Albert Museum (581 inscribed objects), British Museum (31 amulet rings) and word searches in Deutsche Inschriften Online, by Claude, Dec 2026: no -dabas name and no charm against prison found",
+    ""
+   ],
+   [
+    "Kassel, 4° Ms. med. 10, the rest of the book",
+    "The recipe and charm sections and the back cover were looked through by Claude on the page images, Dec 2026: no other prison charm seen",
+    "https://orka.bibliothek.uni-kassel.de/viewer/image/1719988100486/19/"
    ]
   ]
  }
