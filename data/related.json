@@ -125,6 +125,11 @@
     "Florence, Plut. 44.33",
     "Only a sample of pages was seen, without the Joshua entry",
     ""
+   ],
+   [
+    "CoMMA corpus: 32,763 machine-read manuscripts, mostly from French libraries",
+    "Near-match search by Claude, Dec 2026: no copy of the couplet, and one new text with Joshua’s name (Paris, latin 7349). Late cursive hands are read badly, and few books come from the German-speaking area",
+    "https://huggingface.co/datasets/comma-project/comma-jsonl"
    ]
   ]
  }

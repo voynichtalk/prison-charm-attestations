@@ -1347,5 +1347,50 @@
     ]
    }
   ]
+ },
+ "paris-bnf-latin-7349": {
+  "clip_size": [
+   1310,
+   260
+  ],
+  "words": {
+   "name": [
+    [
+     996,
+     134,
+     252,
+     44
+    ]
+   ]
+  },
+  "parts": [
+   {
+    "label": "",
+    "lines": [
+     "Nomina explanata .",
+     "Hoc Nomen est cu(m) quo Josue fecit Stare solem in loco suo",
+     "(contra) natura(m) p(ro)p(ri)am quomodo gabaonitas (et) 24or Reges deui(n)cit",
+     "Et hoc est magnu(m) et virtuosu(m) t(er)ribile et time(n)du(m) {name:ationodabasar}",
+     "et hoc nom(en) dat vindicta(m) de inimicis et quicu(m)q(ue) sup(er) se portau(er)it",
+     "Aliquid no(n) pot(er)it eu(m) Retin(er)e nec in Bello ab aliquo poterit sup(er)ari"
+    ],
+    "translation": "Names explained. This is the name with which Joshua made the sun stand in its place, against its own nature, as he defeated the Gibeonites and 24 kings. And this is a great, powerful, terrible and fearful name: ationodabasar. And this name gives vengeance on enemies. And whoever carries it on him, nothing will be able to hold him, nor can he be overcome by anyone in war."
+   }
+  ],
+  "show": [
+   {
+    "box": [
+     100,
+     122,
+     1190,
+     132
+    ],
+    "lines": [
+     3,
+     4,
+     5
+    ]
+   }
+  ]
  }
 }

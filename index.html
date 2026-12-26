@@ -111,10 +111,10 @@ function readers(r){
  const own=`${(ST[r.status]||'').replace('Read ',r.status=='forum'?'Read ':'Read by Claude ')}.${hc||' Not yet checked by a person.'}`;
  if(!L.length)return own;
  return `${how=='name'?(/^“/.test(L[0][0])?'Name read in':'Name read by'):'Partly based on readings by'} ${who}. The rest was ${own[0].toLowerCase()+own.slice(1).replace('. Not yet',', not yet')}`}
-// Similarity to f. 116v, not descent: line 1 of the couplet, then a split name, prison, crosses, "multos" and a name in -dabas
+// Similarity to f. 116v, not descent: line 1 of the couplet, then a split name, prison, crosses, "multos" and a name with -dabas
 function score(r){
  const f=r.features.split('; '),n=norm(r.name_form.replace(/[()]/g,'')).trim(),p=P[r.id];
- return (f.includes('couplet line 1')?8:0)+(/\bmultos\b/.test(p?norm(words(p,'multos')):norm(r.reading))?1:0)+(/[ +]/.test(n)?4:0)+(f.includes('prison')?3:0)+(f.includes('crosses')?2:0)+(/dabas$/.test(n)?.5:0)+(p&&words(p,'carcere')?.25:0)}
+ return (f.includes('couplet line 1')?8:0)+(/\bmultos\b/.test(p?norm(words(p,'multos')):norm(r.reading))?1:0)+(/[ +]/.test(n)?4:0)+(f.includes('prison')?3:0)+(f.includes('crosses')?2:0)+(/dabas/.test(n)?.5:0)+(p&&words(p,'carcere')?.25:0)}
 function draw(){
  const S=[...D].sort((a,b)=>score(b)-score(a)||(+a.year_sort||9999)-(+b.year_sort||9999)),of=k=>S.filter(r=>r.group==k).map(card).join('');
  const vm=A?card({id:'voynich-f116v',shelfmark:'Voynich manuscript',folio:'f. 116v',language:'',url:A.url,clip:A.clip,clip_rights:A.clip_rights,notes:'This is a proposed reading. Parts of the line are faded.'}):'';
