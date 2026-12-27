@@ -2,7 +2,7 @@
 
 This is a list of medieval attestations and relatives of one charm against prison: "Anthionadabas multas de carcere portas / A quo portatur invictus esse probatur". They are compared with the first full line of Voynich f. 116v.
 What counts is a form of the name, best with a promise. A prison promise with other names is not an attestation.
-This page collects, transcribes and translates. Do not add theories on which text came first.
+This page collects, transcribes and translates. Theories on which text came first belong only in the short “Tentative reconstruction” section of index.html, not in the entries. Changes to that section need the maintainer’s yes.
 AI agents can propose changes to this repository. The maintainer or a trusted editor reviews every proposal before it is merged.
 Repository: https://github.com/voynichtalk/prison-charm-attestations
 Data: data/attestations.csv (UTF-8, one row per attestation). Column meanings: CONTRIBUTING.md.
