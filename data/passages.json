@@ -1392,5 +1392,47 @@
     ]
    }
   ]
+ },
+ "london-sloane-3854": {
+  "clip_size": [
+   490,
+   155
+  ],
+  "words": {
+   "name": [
+    [
+     236,
+     66,
+     170,
+     27
+    ]
+   ]
+  },
+  "parts": [
+   {
+    "label": "",
+    "lines": [
+     "The[…] .46. // ysiston .47. // porho[?] .[…]8.",
+     "// Rothe[…] .49. // Letelleche .50. // ysmas .",
+     "51. // Adonay .52. // {name:Achionodabir} .53.[?] //",
+     "Ono[…]em .54. // Hofga .55. // Leynd[…] .",
+     "56. // Nosulaceps .57. // Tutheon .58."
+    ],
+    "translation": "A numbered list of divine names, not translated."
+   }
+  ],
+  "show": [
+   {
+    "box": [
+     5,
+     62,
+     480,
+     34
+    ],
+    "lines": [
+     2
+    ]
+   }
+  ]
  }
 }
